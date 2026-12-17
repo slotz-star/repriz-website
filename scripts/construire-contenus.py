@@ -307,11 +307,11 @@ def patch_main_pages():
         doc=html.parse(str(OUT/file))
         for a in doc.xpath('//footer//a[normalize-space(.)="Rencontrer les associés"]'):
             parent=a.getparent()
-            parent.append(fragment('<a href="cas-clients.html">Cas clients</a>'))
-            parent.append(fragment('<a href="blog.html">Blog</a>'))
             parent.append(fragment('<a href="contact/index.html">Contact</a>'))
-            for path,label in [('offres','Nos offres'),('catalogue-formations','Formations'),('diagnostics','Diagnostics'),('soiree-repriz','Soirée REPRIZ')]:
-                parent.append(fragment(f'<a href="{path}/index.html">{label}</a>'))
+            resources=fragment('<nav class="footer-resources" aria-label="Ressources"><h3>Ressources</h3></nav>')
+            for path,label in [('cas-clients','Cas clients'),('blog','Blog'),('offres','Nos offres'),('catalogue-formations','Formations'),('diagnostics','Diagnostics'),('soiree-repriz','Soirée REPRIZ')]:
+                resources.append(fragment(f'<a href="{path}/index.html">{label}</a>'))
+            parent.getparent().append(resources)
         if file=='index.html':
             track=doc.xpath('//*[@id="case-track"]')[0]
             radu=next(i for i in PROFILES if i['name']=='Radu Gajos')

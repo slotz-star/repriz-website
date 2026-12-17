@@ -92,3 +92,12 @@
 .stage-tab .stage-share{display:block;margin:16px 0 0;font:400 14px/1.5 var(--body);color:var(--secondary)}
 .stage-tab[aria-selected=true] .stage-situation{color:var(--orange-dark)}
 .stat-reference{font-weight:700;white-space:nowrap}
+
+/* Répartir les liens du pied de page sans allonger une seule colonne. */
+.footer-top{grid-template-columns:1.35fr 1fr 1fr 1fr;gap:clamp(24px,3vw,48px);align-items:start;margin-bottom:32px}
+.footer-top>div,.footer-top>nav{min-width:0}
+.footer-top a{line-height:1.6;margin-bottom:10px}
+.footer-bottom{align-items:center}
+.footer-bottom>p{margin:0}
+@media(max-width:1000px){.footer-top{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.footer-brand{grid-column:1/-1}.footer-brand p{max-width:440px}}
+@media(max-width:600px){.footer-top{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 20px}.footer-resources{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}.footer-resources h3{grid-column:1/-1}.footer-bottom{align-items:flex-start}.footer-bottom>div{display:flex;flex-wrap:wrap;gap:4px 16px}.footer-bottom a{margin:0}}
