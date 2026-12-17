@@ -1,0 +1,3858 @@
+{
+  "pages": [
+    {
+      "file": "site/blog/accompagnement-dirigeant-pme-alsace/index.html",
+      "canonical": [
+        "https://repriz.net/blog/accompagnement-dirigeant-pme-alsace"
+      ],
+      "title": "Accompagnement dirigeant PME en Alsace : pourquoi se faire conseiller | REPRIZ - Blog REPRIZ",
+      "title_length": 92,
+      "description": [
+        "Diriger une PME en Alsace, c'est décider seul. Découvrez ce qu'un cabinet de conseil fondé par des entrepreneurs peut changer pour vous."
+      ],
+      "description_length": 136,
+      "h1": [
+        "Pourquoi se faire accompagner quand on dirige une PME en Alsace"
+      ],
+      "words": 457,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 5,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/blog/dirigeant-pme-alsace-7-signes-accompagnement/index.html",
+      "canonical": [
+        "https://repriz.net/blog/dirigeant-pme-alsace-7-signes-accompagnement"
+      ],
+      "title": "Dirigeant de PME en Alsace : 7 signes pour être accompagné - Blog REPRIZ",
+      "title_length": 72,
+      "description": [
+        "Décisions repoussées, équipe dépendante, croissance sans marge : 7 signes qu'un dirigeant de PME en Alsace a besoin d'un cabinet de conseil."
+      ],
+      "description_length": 140,
+      "h1": [
+        "Dirigeant de PME en Alsace : 7 signes qu'il est temps de se faire accompagner"
+      ],
+      "words": 1640,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 5,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/blog/formation-ia-entreprise-usages-concrets/index.html",
+      "canonical": [
+        "https://repriz.net/blog/formation-ia-entreprise-usages-concrets"
+      ],
+      "title": "Formation IA en entreprise : 5 usages concrets | REPRIZ - Blog REPRIZ",
+      "title_length": 69,
+      "description": [
+        "Comptes rendus, assistants IA, mini-agents, sécurité des données : 5 usages concrets de l'IA en PME vus en formation IA de 3 jours."
+      ],
+      "description_length": 131,
+      "h1": [
+        "Formation IA en entreprise : 5 usages concrets dès la première semaine"
+      ],
+      "words": 1655,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 5,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/blog/ia-entreprise-usage-structure/index.html",
+      "canonical": [
+        "https://repriz.net/blog/ia-entreprise-usage-structure"
+      ],
+      "title": "IA en entreprise : passer du bricolage à l'usage structuré | REPRIZ - Blog REPRIZ",
+      "title_length": 81,
+      "description": [
+        "Vos équipes utilisent déjà l'IA, sans cadre ni méthode. Découvrez comment structurer son usage en 3 jours de formation en présentiel."
+      ],
+      "description_length": 133,
+      "h1": [
+        "IA en entreprise : passer du bricolage individuel à l'usage structuré"
+      ],
+      "words": 416,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 5,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/blog/index.html",
+      "canonical": [
+        "https://repriz.net/blog"
+      ],
+      "title": "Blog REPRIZ — Transmission, reprise et conseil aux dirigeants",
+      "title_length": 61,
+      "description": [
+        "Les articles REPRIZ sur la transmission, la reprise, la structuration des PME et les usages de l’intelligence artificielle."
+      ],
+      "description_length": 123,
+      "h1": [
+        "Des repères pourpréparer la suite."
+      ],
+      "words": 878,
+      "schema_types": [
+        "Blog",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 17,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/blog/qui-suis-je-dans-mon-entreprise-familiale/index.html",
+      "canonical": [
+        "https://repriz.net/blog/qui-suis-je-dans-mon-entreprise-familiale"
+      ],
+      "title": "Qui suis-je dans mon entreprise familiale ?  - Blog REPRIZ",
+      "title_length": 58,
+      "description": [
+        "Les membres des entreprises familiales éprouvent des émotions ambivalentes qui découlent des tensions paradoxales inhérentes à l'entreprise familiale. La gestion des contradictions qui émergent des trois cercles, influence l'harmonie familiale et la longévité de l'entreprise."
+      ],
+      "description_length": 276,
+      "h1": [
+        "Qui suis-je dans mon entreprise familiale ?"
+      ],
+      "words": 769,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 6,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/blog/reprendre-entreprise-se-former-avant-de-signer/index.html",
+      "canonical": [
+        "https://repriz.net/blog/reprendre-entreprise-se-former-avant-de-signer"
+      ],
+      "title": "Reprendre une entreprise : pourquoi se former avant de signer | REPRIZ - Blog REPRIZ",
+      "title_length": 84,
+      "description": [
+        "Cible mal choisie, financement fragile, solitude : les vraies causes d'échec d'une reprise, et pourquoi une formation de 16 jours change tout."
+      ],
+      "description_length": 142,
+      "h1": [
+        "Reprendre une entreprise : pourquoi se former avant de signer"
+      ],
+      "words": 414,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 5,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/blog/reprise-entreprise-100-premiers-jours-repreneur/index.html",
+      "canonical": [
+        "https://repriz.net/blog/reprise-entreprise-100-premiers-jours-repreneur"
+      ],
+      "title": "Reprise d'entreprise : réussir les 100 premiers jours  - Blog REPRIZ",
+      "title_length": 68,
+      "description": [
+        "Écouter, sécuriser, décider : la méthode pour réussir les 100 premiers jours après une reprise d'entreprise. Conseils de repreneurs."
+      ],
+      "description_length": 132,
+      "h1": [
+        "Reprise d'entreprise : les 100 premiers jours du repreneur"
+      ],
+      "words": 1304,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 5,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/blog/reprise-familiale-comment-transformer-l-heritage-en-projet-d-avenir-sans-se-facher/index.html",
+      "canonical": [
+        "https://repriz.net/blog/reprise-familiale-comment-transformer-l-heritage-en-projet-d-avenir-sans-se-facher"
+      ],
+      "title": "Reprise Familiale : Comment transformer l'héritage en projet d'avenir (sans se fâcher) ? - Blog REPRIZ",
+      "title_length": 102,
+      "description": [
+        "La transmission d'une entreprise familiale est bien plus qu'une signature chez le notaire ou un virement bancaire. C'est un passage de flambeau émotionnel, technique et humain."
+      ],
+      "description_length": 176,
+      "h1": [
+        "Reprise Familiale : Comment transformer l'héritage en projet d'avenir (sans se fâcher) ?"
+      ],
+      "words": 899,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 5,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/blog/repriz-soutient-le-sport-alsacien/index.html",
+      "canonical": [
+        "https://repriz.net/blog/repriz-soutient-le-sport-alsacien"
+      ],
+      "title": "Trail du mur paien et REPRIZ - Blog REPRIZ",
+      "title_length": 42,
+      "description": [
+        "Fier de soutenir le sport local : REPRIZ s'associe au Trail du Mur Païen ! 🏃‍♂️⛰️\n\nLe 11 juillet prochain, l'association ASLPSO organise une course exceptionnelle de 13 et 21 km autour du Mont Sainte-Odile. Les coureurs s'élanceront au soleil couchant depuis St-Nabor — et le spectacle s'annonce magnifique."
+      ],
+      "description_length": 307,
+      "h1": [
+        "Repriz soutient le sport alsacien"
+      ],
+      "words": 537,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 5,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/blog/transmettre-entreprise-familiale-5-erreurs/index.html",
+      "canonical": [
+        "https://repriz.net/blog/transmettre-entreprise-familiale-5-erreurs"
+      ],
+      "title": "Transmettre son entreprise familiale : les 5 erreurs à éviter | REPRIZ - Blog REPRIZ",
+      "title_length": 84,
+      "description": [
+        "Anticiper, choisir le bon scénario, préparer le repreneur : les 5 erreurs à éviter pour transmettre son entreprise familiale sereinement."
+      ],
+      "description_length": 137,
+      "h1": [
+        "Transmettre son entreprise familiale : les 5 erreurs à éviter"
+      ],
+      "words": 535,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 5,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/blog/transmettre-ou-reprendre-une-entreprise-familiale-pourquoi-le-technique-ne-suffit-jamais/index.html",
+      "canonical": [
+        "https://repriz.net/blog/transmettre-ou-reprendre-une-entreprise-familiale-pourquoi-le-technique-ne-suffit-jamais"
+      ],
+      "title": "🚀 Transmettre ou reprendre une entreprise familiale : pourquoi le « technique » ne suffit jamais - Blog REPRIZ",
+      "title_length": 110,
+      "description": [
+        "La transmission d’une entreprise familiale ne se limite pas à un montage juridique ou financier. Elle engage des enjeux humains, émotionnels et symboliques profonds qui, s’ils sont négligés, fragilisent la reprise. La réussite repose sur la préparation du repreneur, le lâcher-prise du cédant et une gouvernance claire. Se former, se diagnostiquer et se faire accompagner permet d’aborder cette transformation avec lucidité et de faire durer l’héritage."
+      ],
+      "description_length": 453,
+      "h1": [
+        "🚀 Transmettre ou reprendre une entreprise familiale : pourquoi le « technique » ne suffit jamais"
+      ],
+      "words": 762,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 5,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/blog/transmission-de-l-entreprise-familiale-conflits-entre-heritiers/index.html",
+      "canonical": [
+        "https://repriz.net/blog/transmission-de-l-entreprise-familiale-conflits-entre-heritiers"
+      ],
+      "title": "Transmission de l’entreprise familiale , conflits entre héritiers - Blog REPRIZ",
+      "title_length": 80,
+      "description": [
+        "La transmission d’une entreprise familiale est un défi humain autant que stratégique. Entre émotions, non-dits et conflits potentiels, elle nécessite anticipation, dialogue et accompagnement pour préserver l’équilibre familial et la pérennité de l’entreprise."
+      ],
+      "description_length": 259,
+      "h1": [
+        "Transmission de l’entreprise familiale , conflits entre héritiers"
+      ],
+      "words": 1367,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 5,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/blog/transmission-familiale-par-ou-commencer-55-ans/index.html",
+      "canonical": [
+        "https://repriz.net/blog/transmission-familiale-par-ou-commencer-55-ans"
+      ],
+      "title": "Transmission familiale : par où commencer à 55 ans - Blog REPRIZ",
+      "title_length": 64,
+      "description": [
+        "Calendrier, gouvernance familiale, entreprise transmissible, successeur préparé : les 4 chantiers pour transmettre son entreprise familiale."
+      ],
+      "description_length": 140,
+      "h1": [
+        "Transmission familiale : par où commencer quand on a 55 ans ?"
+      ],
+      "words": 985,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 5,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/blog/travailler-sur-son-entreprise-pas-dedans/index.html",
+      "canonical": [
+        "https://repriz.net/blog/travailler-sur-son-entreprise-pas-dedans"
+      ],
+      "title": "IA et dirigeant : travailler sur son entreprise, pas dedans - Blog REPRIZ",
+      "title_length": 73,
+      "description": [
+        "Le repreneur noyé dans l'opérationnel ne manque ni de courage ni de méthode : il n'a pas pris sa place. Quatre usages de l'IA pour l'y ramener."
+      ],
+      "description_length": 143,
+      "h1": [
+        "Travailler sur son entreprise, pas dedans"
+      ],
+      "words": 1389,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 5,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/blog/votre-pme-survivra-t-elle-a-votre-depart-le-piege-silencieux-de-la-transmission/index.html",
+      "canonical": [
+        "https://repriz.net/blog/votre-pme-survivra-t-elle-a-votre-depart-le-piege-silencieux-de-la-transmission"
+      ],
+      "title": "Transmission PME : réussir la cession de votre entreprise - Blog REPRIZ",
+      "title_length": 71,
+      "description": [
+        "350 000 PME à transmettre : découvrez les piliers essentiels pour préparer votre cession, valoriser votre entreprise et réussir le passage de témoin."
+      ],
+      "description_length": 149,
+      "h1": [
+        "Votre PME survivra-t-elle à votre départ ? Le piège silencieux de la transmission"
+      ],
+      "words": 1277,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 5,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/cabinet-conseil-alsace/index.html",
+      "canonical": [
+        "https://repriz.net/cabinet-conseil-alsace"
+      ],
+      "title": "Cabinet de conseil en Alsace pour PME | REPRIZ",
+      "title_length": 46,
+      "description": [
+        "Cabinet de conseil en Alsace : stratégie, transmission et reprise d'entreprise. REPRIZ accompagne les PME à Strasbourg, Colmar et Mulhouse."
+      ],
+      "description_length": 139,
+      "h1": [
+        "Un cabinet de conseil en Alsace, fondé par des entrepreneurs"
+      ],
+      "words": 333,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "ProfessionalService",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/cabinet-conseil-dirigeants-grand-est/index.html",
+      "canonical": [
+        "https://repriz.net/cabinet-conseil-dirigeants-grand-est"
+      ],
+      "title": "Cabinet de conseil pour dirigeants Grand Est | REPRIZ",
+      "title_length": 53,
+      "description": [
+        "Cabinet de conseil pour dirigeants de PME dans le Grand Est : stratégie, reprise, transmission d'entreprise. À Strasbourg, Colmar et Mulhouse."
+      ],
+      "description_length": 142,
+      "h1": [
+        "Le cabinet de conseil des dirigeants du Grand Est"
+      ],
+      "words": 308,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "ProfessionalService",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/cap/index.html",
+      "canonical": [
+        "https://repriz.net/cap"
+      ],
+      "title": "CAP — six mois pour reprendre la main | REPRIZ",
+      "title_length": 46,
+      "description": [
+        "CAP : deux séances par mois pendant six mois avec l'un des quatre associés. Vous menez les chantiers, on cadre et on pousse jusqu'au bout. Sur devis."
+      ],
+      "description_length": 149,
+      "h1": [
+        "CAP — six mois pour que votre entreprise tourne sans vous."
+      ],
+      "words": 428,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "Service",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/cas-clients/index.html",
+      "canonical": [
+        "https://repriz.net/cas-clients"
+      ],
+      "title": "Cas clients et parcours d’entrepreneurs | REPRIZ",
+      "title_length": 48,
+      "description": [
+        "KOKOL, LIPS, Armelle Mona et les parcours d’Hervé Lambert, Stéphane Lotz, Damien Feller et Radu Gajos : des expériences concrètes de reprise, de transmission et de structuration."
+      ],
+      "description_length": 178,
+      "h1": [
+        "Ils ont faitle chemin."
+      ],
+      "words": 342,
+      "schema_types": [
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 9,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/catalogue-formations/index.html",
+      "canonical": [
+        "https://repriz.net/catalogue-formations"
+      ],
+      "title": "Catalogue des formations REPRIZ - Reprise d'entreprise",
+      "title_length": 54,
+      "description": [
+        "Formations certifiées pour repreneurs et cédants d'entreprises familiales. Parcours ESSOR, ateliers et accompagnements sur-mesure. Financement OPCO."
+      ],
+      "description_length": 148,
+      "h1": [
+        "Catalogue des Formations"
+      ],
+      "words": 363,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "ItemList",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/cgu/index.html",
+      "canonical": [
+        "https://repriz.net/cgu"
+      ],
+      "title": "Conditions Générales d'Utilisation - REPRIZ",
+      "title_length": 43,
+      "description": [
+        "Modalités d'accès et d'utilisation du site repriz.net par NEXUS/REPRIZ. Responsabilités et droits des utilisateurs."
+      ],
+      "description_length": 115,
+      "h1": [
+        "Conditions Générales d'Utilisation"
+      ],
+      "words": 675,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/contact/index.html",
+      "canonical": [
+        "https://repriz.net/contact"
+      ],
+      "title": "Contact REPRIZ — Échanger 30 minutes sur votre entreprise",
+      "title_length": 57,
+      "description": [
+        "Contactez REPRIZ pour préparer une transmission, une reprise ou la structuration de votre PME. Premier échange de 30 minutes, gratuit et confidentiel."
+      ],
+      "description_length": 150,
+      "h1": [
+        "Parlons de votre situation."
+      ],
+      "words": 190,
+      "schema_types": [
+        "ContactPage",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/devenir-repreneur.html",
+      "canonical": [],
+      "title": "Devenir repreneur d’entreprise | REPRIZ",
+      "title_length": 39,
+      "description": [
+        "Cadre, ingénieur ou salarié en réflexion : explorez la reprise d’entreprise et construisez votre projet avec REPRIZ, même sans cible identifiée."
+      ],
+      "description_length": 144,
+      "h1": [
+        "Et si votre avenir professionnel passait par la reprise d’une entreprise ?"
+      ],
+      "words": 759,
+      "schema_types": [
+        "Organization"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 10,
+      "robots": [
+        "noindex,nofollow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/diagnostics/index.html",
+      "canonical": [
+        "https://repriz.net/diagnostics"
+      ],
+      "title": "Diagnostics 360° pour entrepreneurs - REPRIZ",
+      "title_length": 44,
+      "description": [
+        "Évaluez votre profil entrepreneurial avec nos diagnostics en ligne. Analyse complète, résultats personnalisés et debriefing expert inclus."
+      ],
+      "description_length": 138,
+      "h1": [
+        "Diagnostics 360° pour entrepreneurs"
+      ],
+      "words": 152,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 3,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/famille.html",
+      "canonical": [],
+      "title": "Transmettre son entreprise en famille | REPRIZ",
+      "title_length": 46,
+      "description": [
+        "Préparez votre fils ou votre fille à diriger et clarifiez le passage de relais. Formation ESSOR et accompagnement de la transmission familiale."
+      ],
+      "description_length": 143,
+      "h1": [
+        "Votre successeur saura-t-il décider sans se tourner vers vous ?"
+      ],
+      "words": 705,
+      "schema_types": [
+        "Organization"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 10,
+      "robots": [
+        "noindex,nofollow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/financement/index.html",
+      "canonical": [
+        "https://repriz.net/financement"
+      ],
+      "title": "Financement formation REPRIZ - Éligibilité OPCO CPF",
+      "title_length": 51,
+      "description": [
+        "Vérifiez votre éligibilité aux dispositifs de financement : OPCO, CPF, Pôle Emploi. Accompagnement administratif inclus. Certification Qualiopi."
+      ],
+      "description_length": 144,
+      "h1": [
+        "Vérifiez votre éligibilité au financement"
+      ],
+      "words": 137,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/fondateur_damien/index.html",
+      "canonical": [
+        "https://repriz.net/fondateur_damien"
+      ],
+      "title": "DAMIEN FELLER — Damien, fondateur de REPRIZ",
+      "title_length": 43,
+      "description": [
+        "Ouvrir les bons réseaux, qualifier les opportunités et transformer la confiance des prescripteurs en développement commercial durable."
+      ],
+      "description_length": 134,
+      "h1": [
+        "Damien Feller"
+      ],
+      "words": 297,
+      "schema_types": [
+        "ProfilePage",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 5,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/fondateur_herve/index.html",
+      "canonical": [
+        "https://repriz.net/fondateur_herve"
+      ],
+      "title": "HERVÉ LAMBERT — Hervé, fondateur de REPRIZ",
+      "title_length": 42,
+      "description": [
+        "Porter la vision, garantir la méthode et transmettre une expertise de trente ans auprès des dirigeants."
+      ],
+      "description_length": 103,
+      "h1": [
+        "Hervé Lambert"
+      ],
+      "words": 314,
+      "schema_types": [
+        "ProfilePage",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 5,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/fondateur_radu/index.html",
+      "canonical": [
+        "https://repriz.net/fondateur_radu"
+      ],
+      "title": "RADU GAJOS — Radu, fondateur de REPRIZ",
+      "title_length": 38,
+      "description": [
+        "Transformer une expertise de conseil à forte valeur ajoutée en un dispositif de développement structuré, mesurable et reproductible."
+      ],
+      "description_length": 132,
+      "h1": [
+        "Radu Gajos"
+      ],
+      "words": 313,
+      "schema_types": [
+        "ProfilePage",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 5,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/fondateur_stephane/index.html",
+      "canonical": [
+        "https://repriz.net/fondateur_stephane"
+      ],
+      "title": "STÉPHANE LOTZ — Stéphane, fondateur de REPRIZ",
+      "title_length": 45,
+      "description": [
+        "Transformer la vision et la méthode en une organisation fiable, industrialisable et capable de délivrer à grande échelle."
+      ],
+      "description_length": 121,
+      "h1": [
+        "Stéphane Lotz"
+      ],
+      "words": 324,
+      "schema_types": [
+        "ProfilePage",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 5,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/formation-ia/index.html",
+      "canonical": [
+        "https://repriz.net/formation-ia"
+      ],
+      "title": "Formation IA pour dirigeants et équipes — 3 jours | REPRIZ",
+      "title_length": 58,
+      "description": [
+        "Formation IA de 3 jours, en présentiel, en entreprise ou en inter : exploiter le chat IA, créer ses assistants IA, construire ses premiers mini-agents et sécuriser les données."
+      ],
+      "description_length": 176,
+      "h1": [
+        "Trois jours pour passer de spectateur à utilisateur de l'IA"
+      ],
+      "words": 302,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "Course",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/formation-reprise-entreprise/index.html",
+      "canonical": [
+        "https://repriz.net/formation-reprise-entreprise"
+      ],
+      "title": "Formation reprise d'entreprise : 16 jours pour reprendre | REPRIZ",
+      "title_length": 65,
+      "description": [
+        "Formation à la reprise d'entreprise : le programme ESSOR, 16 jours pour apprendre à trouver, évaluer, financer et reprendre une entreprise. Animé par des repreneurs."
+      ],
+      "description_length": 165,
+      "h1": [
+        "Se former à la reprise d'entreprise avant de signer"
+      ],
+      "words": 292,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "Course",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/formations/210bdf26-1096-4fd2-85b4-05af7f979004/index.html",
+      "canonical": [
+        "https://repriz.net/formations/210bdf26-1096-4fd2-85b4-05af7f979004"
+      ],
+      "title": "Comprendre vos chiffres sans être comptable — Formation REPRIZ",
+      "title_length": 62,
+      "description": [
+        "Savoir lire ses comptes, comprendre son bilan, décoder les marges, éviter les pièges comptables et prendre de meilleures décisions."
+      ],
+      "description_length": 131,
+      "h1": [
+        "Comprendre vos chiffres sans être comptable"
+      ],
+      "words": 606,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/formations/23d901b2-3a8d-47d7-9d49-287565a383c8/index.html",
+      "canonical": [
+        "https://repriz.net/formations/23d901b2-3a8d-47d7-9d49-287565a383c8"
+      ],
+      "title": "Sortir du one-man-show — Formation REPRIZ",
+      "title_length": 41,
+      "description": [
+        "Transformer une organisation artisanale ou trop dépendante du dirigeant en un système clair, robuste et transmissible."
+      ],
+      "description_length": 118,
+      "h1": [
+        "Sortir du one-man-show"
+      ],
+      "words": 431,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/formations/3271c8c4-a4d6-4e16-92ab-6ac5198464b3/index.html",
+      "canonical": [
+        "https://repriz.net/formations/3271c8c4-a4d6-4e16-92ab-6ac5198464b3"
+      ],
+      "title": "Le numérique sans blabla : savoir quoi décider — Formation REPRIZ",
+      "title_length": 65,
+      "description": [
+        "Couper le bruit, comprendre les impacts réels du numérique sur l'entreprise, clarifier les choix stratégiques et éviter les erreurs coûteuses."
+      ],
+      "description_length": 142,
+      "h1": [
+        "Le numérique sans blabla : savoir quoi décider"
+      ],
+      "words": 443,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/formations/3c3d9dc1-3d92-49e8-82b9-da443e010c2c/index.html",
+      "canonical": [
+        "https://repriz.net/formations/3c3d9dc1-3d92-49e8-82b9-da443e010c2c"
+      ],
+      "title": "90 jours pour reprendre la main — Formation REPRIZ",
+      "title_length": 50,
+      "description": [
+        "Sortir la tête du guidon, clarifier les priorités, identifier les vrais blocages et repartir avec une feuille de route opérationnelle à 90 jours."
+      ],
+      "description_length": 145,
+      "h1": [
+        "90 jours pour reprendre la main"
+      ],
+      "words": 788,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/formations/63027902-bc43-4f22-8cd6-5298c296fbe7/index.html",
+      "canonical": [
+        "https://repriz.net/formations/63027902-bc43-4f22-8cd6-5298c296fbe7"
+      ],
+      "title": "Stop au pompier en chef — Formation REPRIZ",
+      "title_length": 42,
+      "description": [
+        "Identifier les dysfonctionnements de l'organisation, clarifier les rôles, responsabiliser l'équipe et mettre fin à l'effet « pompier en chef »."
+      ],
+      "description_length": 143,
+      "h1": [
+        "Stop au pompier en chef"
+      ],
+      "words": 779,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/formations/82454708-b2f9-40c5-8449-48d646fbc218/index.html",
+      "canonical": [
+        "https://repriz.net/formations/82454708-b2f9-40c5-8449-48d646fbc218"
+      ],
+      "title": "Reprendre l'entreprise familiale — Programme ESSOR — Formation REPRIZ",
+      "title_length": 69,
+      "description": [
+        "- Analyser les équilibres humains liés à la reprise d'entreprise.\n- Évaluer l'entreprise dans ses dimensions financières, stratégiques et organisationnelle"
+      ],
+      "description_length": 155,
+      "h1": [
+        "Reprendre l'entreprise familiale — Programme ESSOR"
+      ],
+      "words": 1100,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 3,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/formations/94ad5951-b979-4d68-85c1-cbef0ca5c362/index.html",
+      "canonical": [
+        "https://repriz.net/formations/94ad5951-b979-4d68-85c1-cbef0ca5c362"
+      ],
+      "title": "Piloter sans attendre le bilan — Formation REPRIZ",
+      "title_length": 49,
+      "description": [
+        "Créer un pilotage complet : financier, opérationnel, RH, commercial, qualité. Mettre en place les tableaux de bord, les routines, les décisions."
+      ],
+      "description_length": 144,
+      "h1": [
+        "Piloter sans attendre le bilan"
+      ],
+      "words": 911,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/formations/a995d118-66d5-4e34-a71c-859f10a2115b/index.html",
+      "canonical": [
+        "https://repriz.net/formations/a995d118-66d5-4e34-a71c-859f10a2115b"
+      ],
+      "title": "Mettre le digital et l'IA au travail chez vous — Formation REPRIZ",
+      "title_length": 65,
+      "description": [
+        "Passer de la compréhension à l'action structurée : choix d'outils, cybersécurité, automatisation, pilotage numérique, intégration IA."
+      ],
+      "description_length": 133,
+      "h1": [
+        "Mettre le digital et l'IA au travail chez vous"
+      ],
+      "words": 529,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/formations/c9a7aa13-22ee-434e-8fc9-fc822f285351/index.html",
+      "canonical": [
+        "https://repriz.net/formations/c9a7aa13-22ee-434e-8fc9-fc822f285351"
+      ],
+      "title": "Recruter sans se tromper — Formation REPRIZ",
+      "title_length": 43,
+      "description": [
+        "Transformer le recrutement en système professionnel : attractivité, présélection, conduite d'entretien, intégration."
+      ],
+      "description_length": 116,
+      "h1": [
+        "Recruter sans se tromper"
+      ],
+      "words": 511,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/formations/d4dc31d0-e848-433e-8afa-34d642711244/index.html",
+      "canonical": [
+        "https://repriz.net/formations/d4dc31d0-e848-433e-8afa-34d642711244"
+      ],
+      "title": "Débloquer une organisation qui grippe — Formation REPRIZ",
+      "title_length": 56,
+      "description": [
+        "Comprendre ce qui grippe l'organisation, clarifier les process essentiels, identifier les bons outils et poser les premières corrections."
+      ],
+      "description_length": 137,
+      "h1": [
+        "Débloquer une organisation qui grippe"
+      ],
+      "words": 626,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/formations/f6c9e57f-a6bb-40b1-8c7c-ce96c59d6611/index.html",
+      "canonical": [
+        "https://repriz.net/formations/f6c9e57f-a6bb-40b1-8c7c-ce96c59d6611"
+      ],
+      "title": "Vendre au bon prix, sans perdre vos clients — Formation REPRIZ",
+      "title_length": 62,
+      "description": [
+        "Remodeler les offres, revoir la structure de prix, analyser la marge, créer une gamme cohérente et scalable."
+      ],
+      "description_length": 108,
+      "h1": [
+        "Vendre au bon prix, sans perdre vos clients"
+      ],
+      "words": 541,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/formations/f783119b-8087-4d9f-9814-6156bcb88a92/index.html",
+      "canonical": [
+        "https://repriz.net/formations/f783119b-8087-4d9f-9814-6156bcb88a92"
+      ],
+      "title": "Des ventes qui ne dépendent plus de vous — Formation REPRIZ",
+      "title_length": 59,
+      "description": [
+        "Professionnaliser la vente, sécuriser le développement commercial, standardiser performances & rituels."
+      ],
+      "description_length": 103,
+      "h1": [
+        "Des ventes qui ne dépendent plus de vous"
+      ],
+      "words": 561,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/heure-de-la-transmission/index.html",
+      "canonical": [
+        "https://repriz.net/heure-de-la-transmission"
+      ],
+      "title": "L'Heure de la Transmission : vidéo avec Hervé Lambert | REPRIZ",
+      "title_length": 62,
+      "description": [
+        "Entre 350 000 et 700 000 entreprises devront changer de main. Hervé Lambert explique comment rendre une PME transmissible : homme-clé, passage de témoin, 5 piliers."
+      ],
+      "description_length": 164,
+      "h1": [
+        "L'Heure de la Transmission"
+      ],
+      "words": 395,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/index.html",
+      "canonical": [],
+      "title": "REPRIZ — Préparer la transmission et la reprise de votre PME",
+      "title_length": 60,
+      "description": [
+        "Des entrepreneurs pour préparer votre transmission, votre reprise et la suite de votre entreprise. Cabinet de conseil en Alsace et Grand Est."
+      ],
+      "description_length": 141,
+      "h1": [
+        "Préparer les dirigeants àtransmettre et à reprendre une entreprise."
+      ],
+      "words": 1118,
+      "schema_types": [
+        "Organization"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 13,
+      "robots": [
+        "noindex,nofollow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/le-reseau-repriz/index.html",
+      "canonical": [
+        "https://repriz.net/le-reseau-repriz"
+      ],
+      "title": "Le réseau REPRIZ - Communauté de repreneurs",
+      "title_length": 43,
+      "description": [
+        "Rejoignez une communauté de dirigeants et de partenaires. Entraide, ressources exclusives et accompagnement continu."
+      ],
+      "description_length": 116,
+      "h1": [
+        "Le réseau REPRIZ"
+      ],
+      "words": 125,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/mentions-legales/index.html",
+      "canonical": [
+        "https://repriz.net/mentions-legales"
+      ],
+      "title": "Mentions légales - REPRIZ",
+      "title_length": 25,
+      "description": [
+        "Informations légales et réglementaires du site repriz.net édité par NEXUS. Éditeur, hébergement, propriété intellectuelle."
+      ],
+      "description_length": 122,
+      "h1": [
+        "Mentions légales"
+      ],
+      "words": 490,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/offres/index.html",
+      "canonical": [
+        "https://repriz.net/offres"
+      ],
+      "title": "Nos offres — REPRIZ | Diagnostic, accompagnement, conseil et formation",
+      "title_length": 70,
+      "description": [
+        "Repriz360, CAP, missions de conseil et formations : découvrez les offres REPRIZ pour les dirigeants de PME aux moments clés de leur entreprise."
+      ],
+      "description_length": 143,
+      "h1": [
+        "Des entrepreneurs, à vos côtés"
+      ],
+      "words": 312,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "ItemList",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/politique-confidentialite/index.html",
+      "canonical": [
+        "https://repriz.net/politique-confidentialite"
+      ],
+      "title": "Politique de Confidentialité - REPRIZ",
+      "title_length": 37,
+      "description": [
+        "Protection de vos données personnelles. RGPD, cookies et droits des utilisateurs sur repriz.net."
+      ],
+      "description_length": 96,
+      "h1": [
+        "Politique de Confidentialité"
+      ],
+      "words": 695,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/programme/index.html",
+      "canonical": [
+        "https://repriz.net/programme"
+      ],
+      "title": "ESSOR — préparer un repreneur | REPRIZ",
+      "title_length": 38,
+      "description": [
+        "ESSOR : seize jours pour préparer celui ou celle qui prendra la suite. Programme, calendrier des sessions et modalités de financement."
+      ],
+      "description_length": 134,
+      "h1": [
+        "Le programme complet de votre réussite"
+      ],
+      "words": 139,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/programme-formation-detaille/index.html",
+      "canonical": [
+        "https://repriz.net/programme-formation-detaille"
+      ],
+      "title": "Formation Reprise d'Entreprise Familiale - ESSOR | REPRIZ",
+      "title_length": 57,
+      "description": [
+        "Programme complet de 16 jours pour reprendre une entreprise familiale. Objectifs, modules, tarifs et financement. Certification Qualiopi."
+      ],
+      "description_length": 137,
+      "h1": [
+        "Reprise d'entreprise familiale"
+      ],
+      "words": 564,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 3,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/programme_essor/index.html",
+      "canonical": [
+        "https://repriz.net/programme_essor"
+      ],
+      "title": "ESSOR — 16 jours pour réussir votre reprise | REPRIZ",
+      "title_length": 52,
+      "description": [
+        "ESSOR : 16 jours pour sécuriser votre reprise d'entreprise familiale, affirmer votre légitimité de dirigeant et structurer votre PME. Programme signature REPRIZ."
+      ],
+      "description_length": 161,
+      "h1": [
+        "ESSOR.16 jours pourincarner votrereprise."
+      ],
+      "words": 205,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "Course",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 2,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/reprendre.html",
+      "canonical": [],
+      "title": "Reprendre une entreprise | REPRIZ",
+      "title_length": 33,
+      "description": [
+        "Validez votre projet de reprise, préparez votre financement et votre prise de fonction. Découvrez les parcours ESSOR et CAP de REPRIZ."
+      ],
+      "description_length": 134,
+      "h1": [
+        "Et si votre avenir passait par la reprise d’une entreprise ?"
+      ],
+      "words": 808,
+      "schema_types": [
+        "Organization"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 10,
+      "robots": [
+        "noindex,nofollow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/repreneur.html",
+      "canonical": [],
+      "title": "Racheter une entreprise : se préparer | REPRIZ",
+      "title_length": 46,
+      "description": [
+        "Choisir la bonne entreprise, préparer la reprise et réussir votre prise de fonction. ESSOR et CAP vous accompagnent dans les moments clés."
+      ],
+      "description_length": 138,
+      "h1": [
+        "Cette entreprise est à vendre. Mais est-elle faite pour vous ?"
+      ],
+      "words": 974,
+      "schema_types": [
+        "Organization"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 6,
+      "robots": [
+        "noindex,nofollow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/ressources/cas-client/armelle-mona-legitimite-pilotage-entreprise/index.html",
+      "canonical": [
+        "https://repriz.net/ressources/cas-client/armelle-mona-legitimite-pilotage-entreprise"
+      ],
+      "title": "Armelle Mona : retrouver sa légitimité | REPRIZ - Cas client REPRIZ",
+      "title_length": 67,
+      "description": [
+        "Le témoignage d’Armelle Mona : légitimité managériale, pilotage financier mensuel et développement d’une entreprise de paysagisme d’intérieur en Alsace."
+      ],
+      "description_length": 152,
+      "h1": [
+        "Armelle Mona : retrouver sa légitimité et structurer le développement"
+      ],
+      "words": 434,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 5,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/ressources/cas-client/kokol-vincent-transmission-entreprise-familiale/index.html",
+      "canonical": [
+        "https://repriz.net/ressources/cas-client/kokol-vincent-transmission-entreprise-familiale"
+      ],
+      "title": "KOKOL : reprendre l'entreprise familiale | REPRIZ - Cas client REPRIZ",
+      "title_length": 69,
+      "description": [
+        "Transmission père-fils chez KOKOL, chaudronnerie industrielle du Grand Est : 9 mois d'accompagnement REPRIZ, donation actée le 23 mai 2023, légitimité de dirigeant acquise."
+      ],
+      "description_length": 172,
+      "h1": [
+        "KOKOL : reprendre l'entreprise familiale et prendre sa place de dirigeant"
+      ],
+      "words": 607,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 5,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/ressources/cas-client/lips-thomas-habsiger-transmission-entreprise-familiale/index.html",
+      "canonical": [
+        "https://repriz.net/ressources/cas-client/lips-thomas-habsiger-transmission-entreprise-familiale"
+      ],
+      "title": "LIPS : préparer la transmission familiale en Alsace | REPRIZ - Cas client REPRIZ",
+      "title_length": 80,
+      "description": [
+        "Avec Thomas HABSIGER chez LIPS, structurer la gestion et l’organisation pour préparer la transmission d’une entreprise familiale artisanale en Alsace."
+      ],
+      "description_length": 150,
+      "h1": [
+        "LIPS : préparer la transmission en structurant l’entreprise"
+      ],
+      "words": 558,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 5,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/reunion-transmission-familiale/index.html",
+      "canonical": [
+        "https://repriz.net/reunion-transmission-familiale"
+      ],
+      "title": "Transmettre son entreprise à son fils ou à sa fille : réunion d'information ESSOR | REPRIZ",
+      "title_length": 90,
+      "description": [
+        "Réunion d'information en ligne, en direct sur Teams, pour préparer la transmission de votre entreprise à votre fils ou à votre fille : un cas concret, la formation ESSOR, vos questions. Choisissez votre date."
+      ],
+      "description_length": 208,
+      "h1": [
+        "Préparez la relève avant de passer la main."
+      ],
+      "words": 715,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 6,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/salarie.html",
+      "canonical": [],
+      "title": "Reprendre l’entreprise où vous travaillez | REPRIZ",
+      "title_length": 50,
+      "description": [
+        "De salarié à dirigeant : préparez votre projet, votre négociation et votre prise de fonction avec ESSOR et REPRIZ."
+      ],
+      "description_length": 114,
+      "h1": [
+        "Vous connaissez l’entreprise par cœur. Et si c’était à vous de la diriger ?"
+      ],
+      "words": 978,
+      "schema_types": [
+        "Organization"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 6,
+      "robots": [
+        "noindex,nofollow"
+      ],
+      "author": []
+    },
+    {
+      "file": "site/soiree-repriz/index.html",
+      "canonical": [
+        "https://repriz.net/soiree-repriz"
+      ],
+      "title": "Soirée anniversaire REPRIZ — 4 novembre 2026 au KMØ",
+      "title_length": 51,
+      "description": [
+        "Une soirée expérientielle entre dirigeants au KMØ à Mulhouse : 32 places, gratuit, sur inscription. Mercredi 4 novembre 2026, de 18 h à 22 h."
+      ],
+      "description_length": 141,
+      "h1": [
+        "Des entrepreneurs, entre pairs."
+      ],
+      "words": 296,
+      "schema_types": [
+        "ProfessionalService",
+        "WebSite",
+        "Event",
+        "BreadcrumbList"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 9,
+      "robots": [
+        "noindex,follow"
+      ],
+      "author": [
+        "REPRIZ by NEXUS"
+      ]
+    },
+    {
+      "file": "site/transmettre.html",
+      "canonical": [],
+      "title": "Transmettre mon entreprise | REPRIZ",
+      "title_length": 35,
+      "description": [
+        "Préparez votre entreprise, votre successeur et le passage de relais. Un premier échange gratuit et confidentiel avec un associé REPRIZ."
+      ],
+      "description_length": 135,
+      "h1": [
+        "Et si le prochain dirigeant de votre entreprise travaillait déjà chez vous ?"
+      ],
+      "words": 968,
+      "schema_types": [
+        "Organization"
+      ],
+      "headings_skipped": false,
+      "missing_alt": [],
+      "images": 10,
+      "robots": [
+        "noindex,nofollow"
+      ],
+      "author": []
+    }
+  ],
+  "schema_counts": {
+    "BlogPosting": 15,
+    "BreadcrumbList": 56,
+    "Blog": 1,
+    "ProfessionalService": 33,
+    "WebSite": 31,
+    "Service": 1,
+    "CollectionPage": 1,
+    "ItemList": 2,
+    "ContactPage": 1,
+    "Organization": 7,
+    "ProfilePage": 4,
+    "Course": 3,
+    "Article": 3,
+    "Event": 1
+  },
+  "organizations": [
+    {
+      "file": "site/cabinet-conseil-alsace/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/cabinet-conseil-alsace/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ — Cabinet de conseil en Alsace",
+        "url": "https://repriz.net/cabinet-conseil-alsace",
+        "description": "Cabinet de conseil en Alsace fondé par des entrepreneurs : stratégie, organisation, transmission et reprise d'entreprise familiale.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Alsace"
+        },
+        "provider": {
+          "@type": "Organization",
+          "name": "REPRIZ",
+          "url": "https://repriz.net",
+          "address": {
+            "@type": "PostalAddress",
+            "addressRegion": "Grand Est",
+            "addressCountry": "FR"
+          }
+        }
+      }
+    },
+    {
+      "file": "site/cabinet-conseil-dirigeants-grand-est/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/cabinet-conseil-dirigeants-grand-est/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ — Cabinet de conseil pour dirigeants, Grand Est",
+        "url": "https://repriz.net/cabinet-conseil-dirigeants-grand-est",
+        "description": "Cabinet de conseil pour dirigeants de PME dans le Grand Est : décisions stratégiques, organisation, transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "provider": {
+          "@type": "Organization",
+          "name": "REPRIZ",
+          "url": "https://repriz.net",
+          "address": {
+            "@type": "PostalAddress",
+            "addressRegion": "Grand Est",
+            "addressCountry": "FR"
+          }
+        }
+      }
+    },
+    {
+      "file": "site/cap/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/catalogue-formations/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/cgu/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/devenir-repreneur.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "REPRIZ",
+        "legalName": "NEXUS SAS",
+        "url": "https://repriz.net/",
+        "email": "contact@repriz.net",
+        "identifier": "980248041",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        }
+      }
+    },
+    {
+      "file": "site/diagnostics/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/famille.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "REPRIZ",
+        "legalName": "NEXUS SAS",
+        "url": "https://repriz.net/",
+        "email": "contact@repriz.net",
+        "identifier": "980248041",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        }
+      }
+    },
+    {
+      "file": "site/financement/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/formation-ia/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/formation-reprise-entreprise/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/formations/210bdf26-1096-4fd2-85b4-05af7f979004/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/formations/23d901b2-3a8d-47d7-9d49-287565a383c8/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/formations/3271c8c4-a4d6-4e16-92ab-6ac5198464b3/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/formations/3c3d9dc1-3d92-49e8-82b9-da443e010c2c/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/formations/63027902-bc43-4f22-8cd6-5298c296fbe7/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/formations/82454708-b2f9-40c5-8449-48d646fbc218/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/formations/94ad5951-b979-4d68-85c1-cbef0ca5c362/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/formations/a995d118-66d5-4e34-a71c-859f10a2115b/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/formations/c9a7aa13-22ee-434e-8fc9-fc822f285351/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/formations/d4dc31d0-e848-433e-8afa-34d642711244/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/formations/f6c9e57f-a6bb-40b1-8c7c-ce96c59d6611/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/formations/f783119b-8087-4d9f-9814-6156bcb88a92/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/heure-de-la-transmission/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "REPRIZ",
+        "legalName": "NEXUS SAS",
+        "url": "https://repriz.net/",
+        "email": "contact@repriz.net",
+        "identifier": "980248041",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        }
+      }
+    },
+    {
+      "file": "site/le-reseau-repriz/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/mentions-legales/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/offres/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/politique-confidentialite/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/programme/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/programme-formation-detaille/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/programme_essor/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/reprendre.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "REPRIZ",
+        "legalName": "NEXUS SAS",
+        "url": "https://repriz.net/",
+        "email": "contact@repriz.net",
+        "identifier": "980248041",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        }
+      }
+    },
+    {
+      "file": "site/repreneur.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "REPRIZ",
+        "legalName": "NEXUS SAS",
+        "url": "https://repriz.net/",
+        "email": "contact@repriz.net",
+        "identifier": "980248041",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        }
+      }
+    },
+    {
+      "file": "site/reunion-transmission-familiale/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/salarie.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "REPRIZ",
+        "legalName": "NEXUS SAS",
+        "url": "https://repriz.net/",
+        "email": "contact@repriz.net",
+        "identifier": "980248041",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        }
+      }
+    },
+    {
+      "file": "site/soiree-repriz/index.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "REPRIZ",
+        "url": "https://repriz.net",
+        "logo": "https://repriz.net/favicon.png",
+        "image": "https://repriz.net/og-image.jpg",
+        "email": "contact@repriz.net",
+        "description": "Cabinet de conseil fondé par quatre entrepreneurs. REPRIZ accompagne les dirigeants de PME du Grand Est sur la croissance, la structuration, la transformation, la reprise et la transmission.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Grand Est",
+          "addressCountry": "FR"
+        },
+        "knowsAbout": [
+          "Accompagnement de dirigeants de PME",
+          "Reprise d'entreprise familiale",
+          "Transmission d'entreprise",
+          "Structuration et croissance de PME",
+          "Formation de dirigeants"
+        ],
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Stéphane Lotz",
+            "jobTitle": "Directeur des opérations"
+          },
+          {
+            "@type": "Person",
+            "name": "Damien Feller",
+            "jobTitle": "Directeur commercial"
+          },
+          {
+            "@type": "Person",
+            "name": "Hervé Lambert",
+            "jobTitle": "Directeur général, responsable pédagogique"
+          },
+          {
+            "@type": "Person",
+            "name": "Radu Gajos",
+            "jobTitle": "Directeur marketing"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contact@repriz.net",
+          "areaServed": "FR",
+          "availableLanguage": "French"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/repriz"
+        ]
+      }
+    },
+    {
+      "file": "site/transmettre.html",
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "REPRIZ",
+        "legalName": "NEXUS SAS",
+        "url": "https://repriz.net/",
+        "email": "contact@repriz.net",
+        "identifier": "980248041",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Grand Est"
+        }
+      }
+    }
+  ],
+  "external_assets": [
+    "https://diag.repriz.net/embed/questionnaires",
+    "https://fdd156c5.sibforms.com/serve/MUIFAHXUjCnYfywzqxv3nSKDNvVDMvRHouF6ejuWbDRzzhyHTTrEXgzhTZqAMJzPRaEPO8NG8umBBx1WBj872FOcXIaxcELfv2CSLiFUAGDtASYaaqj_1i1w4kUhZaVi98aKWfWwrF2z4oMO4rPZve_fTh2lmgy42pbVJHnkcLHhr-2J2r2jW3Y8euLEYvRDqlTFBnHWQXU30ufSKw==",
+    "https://go.repriz.pro/widget/form/w6RHOmvbJ9uow4gs2L9R",
+    "https://tzmbdufawtvdxawcsvkn.supabase.co/storage/v1/object/public/training-images/66vz86y29ua-1776349481357.jpg",
+    "https://www.youtube-nocookie.com/embed/tEVnudzCOwI?rel=0&modestbranding=1&iv_load_policy=3&color=white"
+  ]
+}
