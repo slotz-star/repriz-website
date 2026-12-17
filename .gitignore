@@ -11,3 +11,5 @@ __pycache__/
 .publication/
 maquettes/*.png
 maquettes/accueil-repriz-v*.html
+
+.npm-cache/

@@ -623,6 +623,198 @@
         }
       ]
     },
+    "assets/historique-31fe8d9f7a24651d.jpg": {
+      "source": "contenu/medias-originaux/historique-31fe8d9f7a24651d.jpg",
+      "sha256": "33f08089ab",
+      "width": 1200,
+      "height": 640,
+      "original_bytes": 62937,
+      "variants": [
+        {
+          "src": "assets/images/historique-31fe8d9f7a24651d-33f08089ab-400.webp",
+          "width": 400,
+          "height": 213,
+          "bytes": 5422
+        },
+        {
+          "src": "assets/images/historique-31fe8d9f7a24651d-33f08089ab-800.webp",
+          "width": 800,
+          "height": 427,
+          "bytes": 11728
+        },
+        {
+          "src": "assets/images/historique-31fe8d9f7a24651d-33f08089ab-1200.webp",
+          "width": 1200,
+          "height": 640,
+          "bytes": 21290
+        }
+      ]
+    },
+    "assets/historique-4b54c60804676e0d.png": {
+      "source": "contenu/medias-originaux/historique-4b54c60804676e0d.png",
+      "sha256": "f092ba197d",
+      "width": 325,
+      "height": 225,
+      "original_bytes": 109511,
+      "variants": [
+        {
+          "src": "assets/images/historique-4b54c60804676e0d-f092ba197d-325.webp",
+          "width": 325,
+          "height": 225,
+          "bytes": 6852
+        }
+      ]
+    },
+    "assets/historique-6a0b736eeeb55822.png": {
+      "source": "contenu/medias-originaux/historique-6a0b736eeeb55822.png",
+      "sha256": "13f9285c1e",
+      "width": 1920,
+      "height": 1440,
+      "original_bytes": 213642,
+      "variants": [
+        {
+          "src": "assets/images/historique-6a0b736eeeb55822-13f9285c1e-400.webp",
+          "width": 400,
+          "height": 300,
+          "bytes": 21406
+        },
+        {
+          "src": "assets/images/historique-6a0b736eeeb55822-13f9285c1e-800.webp",
+          "width": 800,
+          "height": 600,
+          "bytes": 61772
+        },
+        {
+          "src": "assets/images/historique-6a0b736eeeb55822-13f9285c1e-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 122288
+        }
+      ]
+    },
+    "assets/historique-7c803e056d208eab.jpg": {
+      "source": "contenu/medias-originaux/historique-7c803e056d208eab.jpg",
+      "sha256": "30ee37e7a2",
+      "width": 1920,
+      "height": 1080,
+      "original_bytes": 204329,
+      "variants": [
+        {
+          "src": "assets/images/historique-7c803e056d208eab-30ee37e7a2-400.webp",
+          "width": 400,
+          "height": 225,
+          "bytes": 13600
+        },
+        {
+          "src": "assets/images/historique-7c803e056d208eab-30ee37e7a2-800.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 33704
+        },
+        {
+          "src": "assets/images/historique-7c803e056d208eab-30ee37e7a2-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 65286
+        }
+      ]
+    },
+    "assets/historique-7efc295277e7c8d3.png": {
+      "source": "contenu/medias-originaux/historique-7efc295277e7c8d3.png",
+      "sha256": "5b3d73d610",
+      "width": 447,
+      "height": 447,
+      "original_bytes": 15333,
+      "variants": [
+        {
+          "src": "assets/images/historique-7efc295277e7c8d3-5b3d73d610-400.webp",
+          "width": 400,
+          "height": 400,
+          "bytes": 4136
+        },
+        {
+          "src": "assets/images/historique-7efc295277e7c8d3-5b3d73d610-447.webp",
+          "width": 447,
+          "height": 447,
+          "bytes": 4970
+        }
+      ]
+    },
+    "assets/historique-93bfee42dabfa375.jpg": {
+      "source": "contenu/medias-originaux/historique-93bfee42dabfa375.jpg",
+      "sha256": "a8be7067b9",
+      "width": 1200,
+      "height": 640,
+      "original_bytes": 63728,
+      "variants": [
+        {
+          "src": "assets/images/historique-93bfee42dabfa375-a8be7067b9-400.webp",
+          "width": 400,
+          "height": 213,
+          "bytes": 5244
+        },
+        {
+          "src": "assets/images/historique-93bfee42dabfa375-a8be7067b9-800.webp",
+          "width": 800,
+          "height": 427,
+          "bytes": 10946
+        },
+        {
+          "src": "assets/images/historique-93bfee42dabfa375-a8be7067b9-1200.webp",
+          "width": 1200,
+          "height": 640,
+          "bytes": 20802
+        }
+      ]
+    },
+    "assets/historique-a90f03ffcea1155d.png": {
+      "source": "contenu/medias-originaux/historique-a90f03ffcea1155d.png",
+      "sha256": "9271cfffde",
+      "width": 1024,
+      "height": 694,
+      "original_bytes": 795433,
+      "variants": [
+        {
+          "src": "assets/images/historique-a90f03ffcea1155d-9271cfffde-400.webp",
+          "width": 400,
+          "height": 271,
+          "bytes": 16154
+        },
+        {
+          "src": "assets/images/historique-a90f03ffcea1155d-9271cfffde-800.webp",
+          "width": 800,
+          "height": 542,
+          "bytes": 43466
+        },
+        {
+          "src": "assets/images/historique-a90f03ffcea1155d-9271cfffde-1024.webp",
+          "width": 1024,
+          "height": 694,
+          "bytes": 79856
+        }
+      ]
+    },
+    "assets/historique-aef89cb503319536.webp": {
+      "source": "contenu/medias-originaux/historique-aef89cb503319536.webp",
+      "sha256": "445f6199fb",
+      "width": 634,
+      "height": 339,
+      "original_bytes": 14800,
+      "variants": [
+        {
+          "src": "assets/images/historique-aef89cb503319536-445f6199fb-400.webp",
+          "width": 400,
+          "height": 214,
+          "bytes": 8408
+        },
+        {
+          "src": "assets/images/historique-aef89cb503319536-445f6199fb-634.webp",
+          "width": 634,
+          "height": 339,
+          "bytes": 13590
+        }
+      ]
+    },
     "assets/informatique.jpg": {
       "source": "contenu/medias-originaux/informatique.jpg",
       "sha256": "279c03ad7b",
@@ -999,7 +1191,7 @@
       ]
     }
   },
-  "original_bytes": 8869555,
-  "largest_variants_bytes": 2180610,
-  "all_variants_bytes": 3745140
+  "original_bytes": 10349268,
+  "largest_variants_bytes": 2515544,
+  "all_variants_bytes": 4316060
 }

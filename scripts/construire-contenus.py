@@ -16,6 +16,8 @@ CASES, PROFILES = DATA['cases'], DATA['profiles']
 ITEMS = ARTICLES + CASES + PROFILES
 FILES = {i['path']: i['path'].lstrip('/') + '/index.html' for i in ITEMS}
 FILES.update({path:path.lstrip('/')+'/index.html' for path in LEGAL})
+FILES.update({p:p.lstrip('/')+'/index.html' for p in json.loads((ROOT/'contenu/migration/pages-reprises.json').read_text())}) if (ROOT/'contenu/migration/pages-reprises.json').exists() else None
+FILES['/a-propos']='index.html#equipe'
 FILES.update({'/': 'index.html', '/blog': 'blog/index.html', '/ressources': 'blog/index.html', '/contact':'contact/index.html',
               '/cas-clients': 'cas-clients/index.html', '/equipe': 'index.html#equipe',
               '/rendez-vous': 'contact/index.html', '/vendre-mon-entreprise': 'transmettre.html',
@@ -308,6 +310,8 @@ def patch_main_pages():
             parent.append(fragment('<a href="cas-clients.html">Cas clients</a>'))
             parent.append(fragment('<a href="blog.html">Blog</a>'))
             parent.append(fragment('<a href="contact/index.html">Contact</a>'))
+            for path,label in [('offres','Nos offres'),('catalogue-formations','Formations'),('diagnostics','Diagnostics'),('soiree-repriz','Soirée REPRIZ')]:
+                parent.append(fragment(f'<a href="{path}/index.html">{label}</a>'))
         if file=='index.html':
             track=doc.xpath('//*[@id="case-track"]')[0]
             radu=next(i for i in PROFILES if i['name']=='Radu Gajos')
@@ -346,7 +350,7 @@ if __name__=='__main__':
     contact_page()
     legal_pages()
     with (ROOT/'contenu/correspondance-urls.csv').open('w',newline='') as f:
-        writer=csv.writer(f);writer.writerow(['url_historique','fichier_local','canonical'])
+        writer=csv.writer(f,lineterminator="\n");writer.writerow(['url_historique','fichier_local','canonical'])
         for item in ITEMS:
             writer.writerow([item['source'],FILES[item['path']],item['source']])
         writer.writerow([BASE+'/rendez-vous',FILES['/contact'],BASE+'/contact'])

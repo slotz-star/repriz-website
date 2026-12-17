@@ -139,6 +139,7 @@ for src,dest in files.items():
 for script in ['carrousel-parcours.js','animation-deux-cotes.js']:shutil.copyfile(MAQ/script,OUT/script)
 import runpy
 runpy.run_path(str(ROOT/'scripts/construire-contenus.py'),run_name='__main__')
+runpy.run_path(str(ROOT/'scripts/construire-pages-historiques.py'),run_name='__main__')
 media=runpy.run_path(str(ROOT/'scripts/optimiser-medias.py'))
 media['build']();media['apply']()
 # Invalidation ciblée du cache : l'aperçu et les déploiements relisent les actifs modifiés.

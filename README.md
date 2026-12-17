@@ -6,7 +6,7 @@ Site de conseil, transmission et reprise d’entreprise. Domaine conservé : **h
 
 Le dossier `site/` contient le nouveau site statique, les articles, cas clients, quatre parcours d’entrepreneurs, une page Contact commune, les mentions légales et la confidentialité. Les textes éditoriaux, dates, auteurs et métadonnées importés sont vérifiés.
 
-Le domaine et l’hébergement actuels ne sont pas modifiés par l’envoi de ce dépôt. **La migration SEO complète reste à terminer avant la bascule** : consulter `contenu/migration/correspondance-urls.csv`. Le build de production échoue volontairement si une URL historique reste sans contenu ou redirection équivalente. Aucun renvoi global des anciennes pages vers l’accueil n’est prévu.
+Le domaine et l’hébergement actuels ne sont pas modifiés par l’envoi de ce dépôt. **Les 67 URL inventoriées sont couvertes par du contenu ou une redirection explicite** : consulter `contenu/migration/correspondance-urls.csv`. Les 29 pages restantes sont reprises ; la page À propos, le flash diagnostic et les quatre livrets sont exclus à la demande du propriétaire, avec des redirections vers la section associés, Diagnostics et Blog. Les derniers contrôles de domaine, Search Console, mesure et formulaires externes restent nécessaires avant la bascule. Le build de production échoue volontairement si une URL historique reste sans contenu ou redirection équivalente. Aucun renvoi global des anciennes pages vers l’accueil n’est prévu.
 
 ## Aperçu et vérifications
 
@@ -46,3 +46,5 @@ Conserver le domaine, les URL utiles, les contenus, les documents et images réf
 Un seul formulaire central. Les cartes des associés ouvrent leurs parcours. Les mentions légales et la confidentialité sont reprises du site actuel ; le bloc d’identité a été actualisé avec la fiche société et la confirmation du siège à Colmar. Les mentions d’hébergement du texte d’origine devront être revues lors d’une migration effective vers Vercel.
 
 Aucun secret, fichier `.env`, accès CRM ou document interne du coffre Obsidian ne doit être ajouté à ce dépôt public.
+
+La page `/a-propos` et son lien sont retirés à la demande du propriétaire ; une redirection permanente rejoint `/#equipe`.

@@ -6,6 +6,14 @@ Conserver **repriz.net**. Gandi reste le bureau d’enregistrement et le gestion
 
 Le sitemap public récupéré le 17 décembre 2026 contient **64 URL**. Les trois pages légales ont aussi été archivées. Les fichiers `contenu/migration/inventaire-source.json` et `correspondance-urls.csv` recensent titres, descriptions, canonical, source HTML et couverture. Les textes du blog, leurs dates et auteurs sont conservés dans le HTML statique.
 
+## Reprise effectuée le 17 décembre 2026
+
+Les 67 URL inventoriées sont couvertes. Le dernier lot comporte 29 pages conservées à leurs adresses historiques, dont 12 fiches de formation et les CGU. Les titres, descriptions et canonical sont conservés ; 438 paragraphes source sont vérifiés. Les informations de siège des CGU sont actualisées à Colmar.
+
+À la demande du propriétaire, aucun flash diagnostic ni livret n’est importé : `/flash-diagnostic` redirige définitivement vers `/diagnostics` ; les quatre anciennes pages de livrets redirigent vers `/blog`. Les invitations internes correspondantes sont retirées ou réorientées. Cette suppression choisie peut modifier la visibilité des requêtes propres à ces pages : une redirection vers une collection ne remplace pas leur contenu spécialisé.
+
+Le catalogue expose les 12 formations en HTML et propose une recherche locale. Les diagnostics ouvrent le service existant `diag.repriz.net`, indépendant du site. Les vidéos et inscriptions aux événements gardent leurs sources externes. Le nouveau site ne dépend pas des fonctions serveur Lovable pour son contenu ; aucune réception de prospect n’a été testée. Les demandes commerciales utilisent le formulaire central Contact.
+
 ## Contrôle avant production
 
 `scripts/preparer-publication.mjs` refuse la production tant qu’une URL recensée est à l’état `a-migrer`. Le fait d’archiver une page ne signifie pas qu’elle est migrée. Reprendre et tester le contenu et, le cas échéant, ses fonctions : formations, livrets et téléchargements, diagnostic interactif, pages de services, événements et CGU.
@@ -31,3 +39,5 @@ Conserver les contenus originaux, preuves clients, auteurs identifiés, informat
 Un fichier particulier ou un balisage ajouté ne garantit aucune citation par une IA. L’indexation et les fondations SEO restent essentielles ; aucune position ou citation future n’est garantie.
 
 Sources : [Google — migrations et correspondances d’URL](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes), [Google — recherche générative](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), [Vercel — configuration](https://vercel.com/docs/project-configuration/vercel-json).
+
+La page `/a-propos` et son lien sont retirés à la demande du propriétaire ; une redirection permanente rejoint `/#equipe`.

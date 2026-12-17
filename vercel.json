@@ -7,8 +7,18 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/a-propos",
+      "destination": "/#equipe",
+      "permanent": true
+    },
+    {
       "source": "/equipe",
       "destination": "/#equipe",
+      "permanent": true
+    },
+    {
+      "source": "/flash-diagnostic",
+      "destination": "/diagnostics",
       "permanent": true
     },
     {
@@ -39,6 +49,26 @@
     {
       "source": "/vendre-mon-entreprise",
       "destination": "/transmettre",
+      "permanent": true
+    },
+    {
+      "source": "/ressources/livret/les-7-pieges-avant-de-reprendre-une-entreprise",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/ressources/livret/dutreil-transmettre-sans-se-ruiner-nouveautes-2026",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/ressources/livret/checklist-des-100-premiers-jours",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/ressources/livret/les-5-conversations-indispensables-avant-toute-transmission-familiale",
+      "destination": "/blog",
       "permanent": true
     },
     {
@@ -98,7 +128,7 @@
     },
     {
       "source": "/og-image.jpg",
-      "destination": "/assets/images/og-image-31fe8d9f-33f08089ab-1200.webp",
+      "destination": "/assets/images/historique-31fe8d9f7a24651d.webp",
       "permanent": true
     },
     {
@@ -144,6 +174,46 @@
     {
       "source": "/assets/paysagiste-Bg76nl7C.jpg",
       "destination": "/assets/images/paysagiste-06a17a5499-1024.webp",
+      "permanent": true
+    },
+    {
+      "source": "/__l5e/assets-v1/4066de73-e388-433d-ada2-9a48058fffbc/km0-event.png",
+      "destination": "/assets/images/historique-6a0b736eeeb55822.webp",
+      "permanent": true
+    },
+    {
+      "source": "/__l5e/assets-v1/a99e09d4-477b-4500-a503-bc57d77cbef0/km0-logo.png",
+      "destination": "/assets/images/historique-7efc295277e7c8d3.webp",
+      "permanent": true
+    },
+    {
+      "source": "/__l5e/assets-v1/f06e72ec-280e-488d-9ca5-ad72931ef831/km0-hall.png",
+      "destination": "/assets/images/historique-a90f03ffcea1155d.webp",
+      "permanent": true
+    },
+    {
+      "source": "/assets/diagnostics-hero-bytRynMg.jpg",
+      "destination": "/assets/images/historique-7c803e056d208eab.webp",
+      "permanent": true
+    },
+    {
+      "source": "/assets/logo-qualiopi-DPpEbSyV.webp",
+      "destination": "/assets/images/historique-aef89cb503319536.webp",
+      "permanent": true
+    },
+    {
+      "source": "/assets/triangle-fondamental-DG8psYWO.png",
+      "destination": "/assets/images/historique-4b54c60804676e0d.webp",
+      "permanent": true
+    },
+    {
+      "source": "/og-soiree-repriz.jpg",
+      "destination": "/assets/images/historique-93bfee42dabfa375.webp",
+      "permanent": true
+    },
+    {
+      "source": "/favicon.png",
+      "destination": "/assets/images/logo-411dbb7fc0-900.webp",
       "permanent": true
     }
   ],
