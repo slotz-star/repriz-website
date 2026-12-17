@@ -1,0 +1,176 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/equipe",
+      "destination": "/#equipe",
+      "permanent": true
+    },
+    {
+      "source": "/racheter-une-entreprise",
+      "destination": "/repreneur",
+      "permanent": true
+    },
+    {
+      "source": "/rendez-vous",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/reprendre-entreprise-familiale",
+      "destination": "/famille",
+      "permanent": true
+    },
+    {
+      "source": "/ressources",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/transmission-entreprise-familiale",
+      "destination": "/famille",
+      "permanent": true
+    },
+    {
+      "source": "/vendre-mon-entreprise",
+      "destination": "/transmettre",
+      "permanent": true
+    },
+    {
+      "source": "/__l5e/assets-v1/2b9f734f-fa8a-42ac-9755-f46d9e34a35f/kokol-noir-blanc.webp",
+      "destination": "/assets/images/kokol-noir-blanc-6eb788b0-24acf717b7-1000.webp",
+      "permanent": true
+    },
+    {
+      "source": "/__l5e/assets-v1/4d05d120-b1e1-41a4-bdfd-02395c7eeb17/lips-noir-blanc.webp",
+      "destination": "/assets/images/lips-noir-blanc-053b9eac-798583a474-1280.webp",
+      "permanent": true
+    },
+    {
+      "source": "/__l5e/assets-v1/fd574813-cf80-4204-a042-6b5e6ff5862d/armelle-mona-noir-blanc.webp",
+      "destination": "/assets/images/armelle-mona-noir-blanc-ae62dc66-63797cea9e-810.webp",
+      "permanent": true
+    },
+    {
+      "source": "/assets/portrait-damien-feller-D6vytx9V.jpg",
+      "destination": "/assets/images/portrait-damien-feller-D6vytx9V-183fe5e8-3067c25bf4-500.webp",
+      "permanent": true
+    },
+    {
+      "source": "/assets/portrait-herve-lambert-_tBrn3Ql.jpg",
+      "destination": "/assets/images/portrait-herve-lambert--tBrn3Ql-f52d813e-a7f4a9028e-500.webp",
+      "permanent": true
+    },
+    {
+      "source": "/assets/portrait-radu-gajos-8Yo5k7n1.jpg",
+      "destination": "/assets/images/portrait-radu-gajos-8Yo5k7n1-27f94641-698fdf2f40-1024.webp",
+      "permanent": true
+    },
+    {
+      "source": "/assets/portrait-stephane-lotz-DcoC3Qv7.jpg",
+      "destination": "/assets/images/portrait-stephane-lotz-DcoC3Qv7-05795340-bad1f79652-500.webp",
+      "permanent": true
+    },
+    {
+      "source": "/blog-covers/accompagnement.jpg",
+      "destination": "/assets/images/accompagnement-17ab7904-1ac4ed6de9-1200.webp",
+      "permanent": true
+    },
+    {
+      "source": "/blog-covers/formation.jpg",
+      "destination": "/assets/images/formation-d1c7a8bb-c2ad4a1844-1200.webp",
+      "permanent": true
+    },
+    {
+      "source": "/blog-covers/ia.jpg",
+      "destination": "/assets/images/ia-0f119bdb-c2eb5c3495-1200.webp",
+      "permanent": true
+    },
+    {
+      "source": "/blog-covers/transmission.jpg",
+      "destination": "/assets/images/transmission-949223d5-296d84ed51-1200.webp",
+      "permanent": true
+    },
+    {
+      "source": "/og-image.jpg",
+      "destination": "/assets/images/og-image-31fe8d9f-33f08089ab-1200.webp",
+      "permanent": true
+    },
+    {
+      "source": "/__l5e/assets-v1/b93076a6-c9dc-4c76-91b4-f290fa95741e/hero-video.mp4",
+      "destination": "/assets/hero.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/assets/agroalimentaire-CdXProOG.jpg",
+      "destination": "/assets/images/agroalimentaire-83365f528f-1024.webp",
+      "permanent": true
+    },
+    {
+      "source": "/assets/chaudronnerie-PlTTNXMe.jpg",
+      "destination": "/assets/images/chaudronnerie-b5d0a6189d-1024.webp",
+      "permanent": true
+    },
+    {
+      "source": "/assets/travaux-publics-nF9mPay6.jpg",
+      "destination": "/assets/images/travaux-2a72bd5be4-1024.webp",
+      "permanent": true
+    },
+    {
+      "source": "/assets/vigneron-a3TnIol6.jpg",
+      "destination": "/assets/images/vigneron-b45e68e3a8-1024.webp",
+      "permanent": true
+    },
+    {
+      "source": "/assets/maintenance-CfX0Xd9l.jpg",
+      "destination": "/assets/images/maintenance-fc58c4c711-1024.webp",
+      "permanent": true
+    },
+    {
+      "source": "/assets/menuiserie-C7iB8l5v.jpg",
+      "destination": "/assets/images/menuiserie-c97e20379c-1024.webp",
+      "permanent": true
+    },
+    {
+      "source": "/assets/informatique-D1EkP_1R.jpg",
+      "destination": "/assets/images/informatique-279c03ad7b-1024.webp",
+      "permanent": true
+    },
+    {
+      "source": "/assets/paysagiste-Bg76nl7C.jpg",
+      "destination": "/assets/images/paysagiste-06a17a5499-1024.webp",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "missing": [
+        {
+          "type": "host",
+          "value": "repriz.net"
+        }
+      ],
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    }
+  ]
+}

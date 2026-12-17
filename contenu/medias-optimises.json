@@ -1,0 +1,1005 @@
+{
+  "quality": 82,
+  "format": "webp",
+  "images": {
+    "assets/agroalimentaire.jpg": {
+      "source": "contenu/medias-originaux/agroalimentaire.jpg",
+      "sha256": "83365f528f",
+      "width": 1024,
+      "height": 768,
+      "original_bytes": 106327,
+      "variants": [
+        {
+          "src": "assets/images/agroalimentaire-83365f528f-400.webp",
+          "width": 400,
+          "height": 300,
+          "bytes": 15722
+        },
+        {
+          "src": "assets/images/agroalimentaire-83365f528f-800.webp",
+          "width": 800,
+          "height": 600,
+          "bytes": 34512
+        },
+        {
+          "src": "assets/images/agroalimentaire-83365f528f-1024.webp",
+          "width": 1024,
+          "height": 768,
+          "bytes": 51384
+        }
+      ]
+    },
+    "assets/chaudronnerie.jpg": {
+      "source": "contenu/medias-originaux/chaudronnerie.jpg",
+      "sha256": "b5d0a6189d",
+      "width": 1024,
+      "height": 768,
+      "original_bytes": 135901,
+      "variants": [
+        {
+          "src": "assets/images/chaudronnerie-b5d0a6189d-400.webp",
+          "width": 400,
+          "height": 300,
+          "bytes": 21016
+        },
+        {
+          "src": "assets/images/chaudronnerie-b5d0a6189d-800.webp",
+          "width": 800,
+          "height": 600,
+          "bytes": 54566
+        },
+        {
+          "src": "assets/images/chaudronnerie-b5d0a6189d-1024.webp",
+          "width": 1024,
+          "height": 768,
+          "bytes": 88240
+        }
+      ]
+    },
+    "assets/damien.jpg": {
+      "source": "contenu/medias-originaux/damien.jpg",
+      "sha256": "3067c25bf4",
+      "width": 500,
+      "height": 500,
+      "original_bytes": 33667,
+      "variants": [
+        {
+          "src": "assets/images/damien-3067c25bf4-400.webp",
+          "width": 400,
+          "height": 400,
+          "bytes": 9976
+        },
+        {
+          "src": "assets/images/damien-3067c25bf4-500.webp",
+          "width": 500,
+          "height": 500,
+          "bytes": 17268
+        }
+      ]
+    },
+    "assets/editorial/5fc0b97af958984aee4145a3b29a8fea-1797261405992-5bad2c2a.png": {
+      "source": "contenu/medias-originaux/editorial/5fc0b97af958984aee4145a3b29a8fea-1797261405992-5bad2c2a.png",
+      "sha256": "ab9dd64774",
+      "width": 1920,
+      "height": 1080,
+      "original_bytes": 717899,
+      "variants": [
+        {
+          "src": "assets/images/5fc0b97af958984aee4145a3b29a8fea-1797261405992-5bad2c2a-ab9dd64774-400.webp",
+          "width": 400,
+          "height": 225,
+          "bytes": 6772
+        },
+        {
+          "src": "assets/images/5fc0b97af958984aee4145a3b29a8fea-1797261405992-5bad2c2a-ab9dd64774-800.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 17250
+        },
+        {
+          "src": "assets/images/5fc0b97af958984aee4145a3b29a8fea-1797261405992-5bad2c2a-ab9dd64774-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 32460
+        }
+      ]
+    },
+    "assets/editorial/6345125e72818bbc5442c2ad-9b2756-7c1894b11d414894b9f7edaea5a6c16e--9026295c.png": {
+      "source": "contenu/medias-originaux/editorial/6345125e72818bbc5442c2ad-9b2756-7c1894b11d414894b9f7edaea5a6c16e--9026295c.png",
+      "sha256": "938ded25d9",
+      "width": 439,
+      "height": 336,
+      "original_bytes": 58966,
+      "variants": [
+        {
+          "src": "assets/images/6345125e72818bbc5442c2ad-9b2756-7c1894b11d414894b9f7eda-938ded25d9-400.webp",
+          "width": 400,
+          "height": 306,
+          "bytes": 15982
+        },
+        {
+          "src": "assets/images/6345125e72818bbc5442c2ad-9b2756-7c1894b11d414894b9f7eda-938ded25d9-439.webp",
+          "width": 439,
+          "height": 336,
+          "bytes": 17942
+        }
+      ]
+    },
+    "assets/editorial/accompagnement-17ab7904.jpg": {
+      "source": "contenu/medias-originaux/editorial/accompagnement-17ab7904.jpg",
+      "sha256": "1ac4ed6de9",
+      "width": 1200,
+      "height": 688,
+      "original_bytes": 120779,
+      "variants": [
+        {
+          "src": "assets/images/accompagnement-17ab7904-1ac4ed6de9-400.webp",
+          "width": 400,
+          "height": 229,
+          "bytes": 12080
+        },
+        {
+          "src": "assets/images/accompagnement-17ab7904-1ac4ed6de9-800.webp",
+          "width": 800,
+          "height": 459,
+          "bytes": 26606
+        },
+        {
+          "src": "assets/images/accompagnement-17ab7904-1ac4ed6de9-1200.webp",
+          "width": 1200,
+          "height": 688,
+          "bytes": 44820
+        }
+      ]
+    },
+    "assets/editorial/ai-cover-1768226004844-14efa28e.webp": {
+      "source": "contenu/medias-originaux/editorial/ai-cover-1768226004844-14efa28e.webp",
+      "sha256": "d89a3d68d9",
+      "width": 1024,
+      "height": 1024,
+      "original_bytes": 1013803,
+      "variants": [
+        {
+          "src": "assets/images/ai-cover-1768226004844-14efa28e-d89a3d68d9-400.webp",
+          "width": 400,
+          "height": 400,
+          "bytes": 14586
+        },
+        {
+          "src": "assets/images/ai-cover-1768226004844-14efa28e-d89a3d68d9-800.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 33654
+        },
+        {
+          "src": "assets/images/ai-cover-1768226004844-14efa28e-d89a3d68d9-1024.webp",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 49692
+        }
+      ]
+    },
+    "assets/editorial/ai-cover-1788524408965-51452737.webp": {
+      "source": "contenu/medias-originaux/editorial/ai-cover-1788524408965-51452737.webp",
+      "sha256": "646de9b12d",
+      "width": 1024,
+      "height": 1024,
+      "original_bytes": 991081,
+      "variants": [
+        {
+          "src": "assets/images/ai-cover-1788524408965-51452737-646de9b12d-400.webp",
+          "width": 400,
+          "height": 400,
+          "bytes": 8386
+        },
+        {
+          "src": "assets/images/ai-cover-1788524408965-51452737-646de9b12d-800.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 19930
+        },
+        {
+          "src": "assets/images/ai-cover-1788524408965-51452737-646de9b12d-1024.webp",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 30482
+        }
+      ]
+    },
+    "assets/editorial/ai-cover-1788814464477-1ff97152.webp": {
+      "source": "contenu/medias-originaux/editorial/ai-cover-1788814464477-1ff97152.webp",
+      "sha256": "5b21de59c1",
+      "width": 1024,
+      "height": 1024,
+      "original_bytes": 1265221,
+      "variants": [
+        {
+          "src": "assets/images/ai-cover-1788814464477-1ff97152-5b21de59c1-400.webp",
+          "width": 400,
+          "height": 400,
+          "bytes": 16436
+        },
+        {
+          "src": "assets/images/ai-cover-1788814464477-1ff97152-5b21de59c1-800.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 37660
+        },
+        {
+          "src": "assets/images/ai-cover-1788814464477-1ff97152-5b21de59c1-1024.webp",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 54860
+        }
+      ]
+    },
+    "assets/editorial/armelle-mona-noir-blanc-ae62dc66.webp": {
+      "source": "contenu/medias-originaux/editorial/armelle-mona-noir-blanc-ae62dc66.webp",
+      "sha256": "63797cea9e",
+      "width": 810,
+      "height": 286,
+      "original_bytes": 42266,
+      "variants": [
+        {
+          "src": "assets/images/armelle-mona-noir-blanc-ae62dc66-63797cea9e-400.webp",
+          "width": 400,
+          "height": 141,
+          "bytes": 7762
+        },
+        {
+          "src": "assets/images/armelle-mona-noir-blanc-ae62dc66-63797cea9e-800.webp",
+          "width": 800,
+          "height": 282,
+          "bytes": 21404
+        },
+        {
+          "src": "assets/images/armelle-mona-noir-blanc-ae62dc66-63797cea9e-810.webp",
+          "width": 810,
+          "height": 286,
+          "bytes": 27818
+        }
+      ]
+    },
+    "assets/editorial/c1wkg4tik4r-1763629227343-96d167de.png": {
+      "source": "contenu/medias-originaux/editorial/c1wkg4tik4r-1763629227343-96d167de.png",
+      "sha256": "050fb650ac",
+      "width": 686,
+      "height": 320,
+      "original_bytes": 286069,
+      "variants": [
+        {
+          "src": "assets/images/c1wkg4tik4r-1763629227343-96d167de-050fb650ac-400.webp",
+          "width": 400,
+          "height": 187,
+          "bytes": 8472
+        },
+        {
+          "src": "assets/images/c1wkg4tik4r-1763629227343-96d167de-050fb650ac-686.webp",
+          "width": 686,
+          "height": 320,
+          "bytes": 17598
+        }
+      ]
+    },
+    "assets/editorial/egbrrlaevxa-1780343292383-fca72d24.png": {
+      "source": "contenu/medias-originaux/editorial/egbrrlaevxa-1780343292383-fca72d24.png",
+      "sha256": "49b2bb206b",
+      "width": 784,
+      "height": 619,
+      "original_bytes": 668342,
+      "variants": [
+        {
+          "src": "assets/images/egbrrlaevxa-1780343292383-fca72d24-49b2bb206b-400.webp",
+          "width": 400,
+          "height": 316,
+          "bytes": 19682
+        },
+        {
+          "src": "assets/images/egbrrlaevxa-1780343292383-fca72d24-49b2bb206b-784.webp",
+          "width": 784,
+          "height": 619,
+          "bytes": 50590
+        }
+      ]
+    },
+    "assets/editorial/formation-d1c7a8bb.jpg": {
+      "source": "contenu/medias-originaux/editorial/formation-d1c7a8bb.jpg",
+      "sha256": "c2ad4a1844",
+      "width": 1200,
+      "height": 688,
+      "original_bytes": 92138,
+      "variants": [
+        {
+          "src": "assets/images/formation-d1c7a8bb-c2ad4a1844-400.webp",
+          "width": 400,
+          "height": 229,
+          "bytes": 9588
+        },
+        {
+          "src": "assets/images/formation-d1c7a8bb-c2ad4a1844-800.webp",
+          "width": 800,
+          "height": 459,
+          "bytes": 19916
+        },
+        {
+          "src": "assets/images/formation-d1c7a8bb-c2ad4a1844-1200.webp",
+          "width": 1200,
+          "height": 688,
+          "bytes": 33096
+        }
+      ]
+    },
+    "assets/editorial/ia-0f119bdb.jpg": {
+      "source": "contenu/medias-originaux/editorial/ia-0f119bdb.jpg",
+      "sha256": "c2eb5c3495",
+      "width": 1200,
+      "height": 688,
+      "original_bytes": 87062,
+      "variants": [
+        {
+          "src": "assets/images/ia-0f119bdb-c2eb5c3495-400.webp",
+          "width": 400,
+          "height": 229,
+          "bytes": 8250
+        },
+        {
+          "src": "assets/images/ia-0f119bdb-c2eb5c3495-800.webp",
+          "width": 800,
+          "height": 459,
+          "bytes": 17856
+        },
+        {
+          "src": "assets/images/ia-0f119bdb-c2eb5c3495-1200.webp",
+          "width": 1200,
+          "height": 688,
+          "bytes": 30274
+        }
+      ]
+    },
+    "assets/editorial/jysxabq0m6-1763629960000-08ff4a94.png": {
+      "source": "contenu/medias-originaux/editorial/jysxabq0m6-1763629960000-08ff4a94.png",
+      "sha256": "977f61c684",
+      "width": 686,
+      "height": 411,
+      "original_bytes": 346250,
+      "variants": [
+        {
+          "src": "assets/images/jysxabq0m6-1763629960000-08ff4a94-977f61c684-400.webp",
+          "width": 400,
+          "height": 240,
+          "bytes": 9252
+        },
+        {
+          "src": "assets/images/jysxabq0m6-1763629960000-08ff4a94-977f61c684-686.webp",
+          "width": 686,
+          "height": 411,
+          "bytes": 19362
+        }
+      ]
+    },
+    "assets/editorial/kokol-noir-blanc-6eb788b0.webp": {
+      "source": "contenu/medias-originaux/editorial/kokol-noir-blanc-6eb788b0.webp",
+      "sha256": "24acf717b7",
+      "width": 1000,
+      "height": 800,
+      "original_bytes": 112668,
+      "variants": [
+        {
+          "src": "assets/images/kokol-noir-blanc-6eb788b0-24acf717b7-400.webp",
+          "width": 400,
+          "height": 320,
+          "bytes": 15658
+        },
+        {
+          "src": "assets/images/kokol-noir-blanc-6eb788b0-24acf717b7-800.webp",
+          "width": 800,
+          "height": 640,
+          "bytes": 39470
+        },
+        {
+          "src": "assets/images/kokol-noir-blanc-6eb788b0-24acf717b7-1000.webp",
+          "width": 1000,
+          "height": 800,
+          "bytes": 68530
+        }
+      ]
+    },
+    "assets/editorial/lips-noir-blanc-053b9eac.webp": {
+      "source": "contenu/medias-originaux/editorial/lips-noir-blanc-053b9eac.webp",
+      "sha256": "798583a474",
+      "width": 1600,
+      "height": 533,
+      "original_bytes": 225362,
+      "variants": [
+        {
+          "src": "assets/images/lips-noir-blanc-053b9eac-798583a474-400.webp",
+          "width": 400,
+          "height": 133,
+          "bytes": 16586
+        },
+        {
+          "src": "assets/images/lips-noir-blanc-053b9eac-798583a474-800.webp",
+          "width": 800,
+          "height": 266,
+          "bytes": 52582
+        },
+        {
+          "src": "assets/images/lips-noir-blanc-053b9eac-798583a474-1280.webp",
+          "width": 1280,
+          "height": 426,
+          "bytes": 96514
+        }
+      ]
+    },
+    "assets/editorial/nqqz36r100j-1764951693006-7a7643c0.png": {
+      "source": "contenu/medias-originaux/editorial/nqqz36r100j-1764951693006-7a7643c0.png",
+      "sha256": "926b57f40f",
+      "width": 1022,
+      "height": 486,
+      "original_bytes": 505771,
+      "variants": [
+        {
+          "src": "assets/images/nqqz36r100j-1764951693006-7a7643c0-926b57f40f-400.webp",
+          "width": 400,
+          "height": 190,
+          "bytes": 6784
+        },
+        {
+          "src": "assets/images/nqqz36r100j-1764951693006-7a7643c0-926b57f40f-800.webp",
+          "width": 800,
+          "height": 380,
+          "bytes": 17456
+        },
+        {
+          "src": "assets/images/nqqz36r100j-1764951693006-7a7643c0-926b57f40f-1022.webp",
+          "width": 1022,
+          "height": 486,
+          "bytes": 28472
+        }
+      ]
+    },
+    "assets/editorial/og-image-31fe8d9f.jpg": {
+      "source": "contenu/medias-originaux/editorial/og-image-31fe8d9f.jpg",
+      "sha256": "33f08089ab",
+      "width": 1200,
+      "height": 640,
+      "original_bytes": 62937,
+      "variants": [
+        {
+          "src": "assets/images/og-image-31fe8d9f-33f08089ab-400.webp",
+          "width": 400,
+          "height": 213,
+          "bytes": 5422
+        },
+        {
+          "src": "assets/images/og-image-31fe8d9f-33f08089ab-800.webp",
+          "width": 800,
+          "height": 427,
+          "bytes": 11728
+        },
+        {
+          "src": "assets/images/og-image-31fe8d9f-33f08089ab-1200.webp",
+          "width": 1200,
+          "height": 640,
+          "bytes": 21290
+        }
+      ]
+    },
+    "assets/editorial/portrait-damien-feller-D6vytx9V-183fe5e8.jpg": {
+      "source": "contenu/medias-originaux/editorial/portrait-damien-feller-D6vytx9V-183fe5e8.jpg",
+      "sha256": "3067c25bf4",
+      "width": 500,
+      "height": 500,
+      "original_bytes": 33667,
+      "variants": [
+        {
+          "src": "assets/images/portrait-damien-feller-D6vytx9V-183fe5e8-3067c25bf4-400.webp",
+          "width": 400,
+          "height": 400,
+          "bytes": 9976
+        },
+        {
+          "src": "assets/images/portrait-damien-feller-D6vytx9V-183fe5e8-3067c25bf4-500.webp",
+          "width": 500,
+          "height": 500,
+          "bytes": 17268
+        }
+      ]
+    },
+    "assets/editorial/portrait-herve-lambert--tBrn3Ql-f52d813e.jpg": {
+      "source": "contenu/medias-originaux/editorial/portrait-herve-lambert--tBrn3Ql-f52d813e.jpg",
+      "sha256": "a7f4a9028e",
+      "width": 500,
+      "height": 500,
+      "original_bytes": 26951,
+      "variants": [
+        {
+          "src": "assets/images/portrait-herve-lambert--tBrn3Ql-f52d813e-a7f4a9028e-400.webp",
+          "width": 400,
+          "height": 400,
+          "bytes": 8286
+        },
+        {
+          "src": "assets/images/portrait-herve-lambert--tBrn3Ql-f52d813e-a7f4a9028e-500.webp",
+          "width": 500,
+          "height": 500,
+          "bytes": 13484
+        }
+      ]
+    },
+    "assets/editorial/portrait-radu-gajos-8Yo5k7n1-27f94641.jpg": {
+      "source": "contenu/medias-originaux/editorial/portrait-radu-gajos-8Yo5k7n1-27f94641.jpg",
+      "sha256": "698fdf2f40",
+      "width": 1024,
+      "height": 1024,
+      "original_bytes": 166986,
+      "variants": [
+        {
+          "src": "assets/images/portrait-radu-gajos-8Yo5k7n1-27f94641-698fdf2f40-400.webp",
+          "width": 400,
+          "height": 400,
+          "bytes": 11988
+        },
+        {
+          "src": "assets/images/portrait-radu-gajos-8Yo5k7n1-27f94641-698fdf2f40-800.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 40654
+        },
+        {
+          "src": "assets/images/portrait-radu-gajos-8Yo5k7n1-27f94641-698fdf2f40-1024.webp",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 81578
+        }
+      ]
+    },
+    "assets/editorial/portrait-stephane-lotz-DcoC3Qv7-05795340.jpg": {
+      "source": "contenu/medias-originaux/editorial/portrait-stephane-lotz-DcoC3Qv7-05795340.jpg",
+      "sha256": "bad1f79652",
+      "width": 500,
+      "height": 500,
+      "original_bytes": 30731,
+      "variants": [
+        {
+          "src": "assets/images/portrait-stephane-lotz-DcoC3Qv7-05795340-bad1f79652-400.webp",
+          "width": 400,
+          "height": 400,
+          "bytes": 8752
+        },
+        {
+          "src": "assets/images/portrait-stephane-lotz-DcoC3Qv7-05795340-bad1f79652-500.webp",
+          "width": 500,
+          "height": 500,
+          "bytes": 13134
+        }
+      ]
+    },
+    "assets/editorial/transmission-949223d5.jpg": {
+      "source": "contenu/medias-originaux/editorial/transmission-949223d5.jpg",
+      "sha256": "296d84ed51",
+      "width": 1200,
+      "height": 688,
+      "original_bytes": 89419,
+      "variants": [
+        {
+          "src": "assets/images/transmission-949223d5-296d84ed51-400.webp",
+          "width": 400,
+          "height": 229,
+          "bytes": 9008
+        },
+        {
+          "src": "assets/images/transmission-949223d5-296d84ed51-800.webp",
+          "width": 800,
+          "height": 459,
+          "bytes": 18888
+        },
+        {
+          "src": "assets/images/transmission-949223d5-296d84ed51-1200.webp",
+          "width": 1200,
+          "height": 688,
+          "bytes": 32344
+        }
+      ]
+    },
+    "assets/herve.jpg": {
+      "source": "contenu/medias-originaux/herve.jpg",
+      "sha256": "a7f4a9028e",
+      "width": 500,
+      "height": 500,
+      "original_bytes": 26951,
+      "variants": [
+        {
+          "src": "assets/images/herve-a7f4a9028e-400.webp",
+          "width": 400,
+          "height": 400,
+          "bytes": 8286
+        },
+        {
+          "src": "assets/images/herve-a7f4a9028e-500.webp",
+          "width": 500,
+          "height": 500,
+          "bytes": 13484
+        }
+      ]
+    },
+    "assets/informatique.jpg": {
+      "source": "contenu/medias-originaux/informatique.jpg",
+      "sha256": "279c03ad7b",
+      "width": 1024,
+      "height": 768,
+      "original_bytes": 122718,
+      "variants": [
+        {
+          "src": "assets/images/informatique-279c03ad7b-400.webp",
+          "width": 400,
+          "height": 300,
+          "bytes": 18082
+        },
+        {
+          "src": "assets/images/informatique-279c03ad7b-800.webp",
+          "width": 800,
+          "height": 600,
+          "bytes": 47004
+        },
+        {
+          "src": "assets/images/informatique-279c03ad7b-1024.webp",
+          "width": 1024,
+          "height": 768,
+          "bytes": 74034
+        }
+      ]
+    },
+    "assets/logo.png": {
+      "source": "contenu/medias-originaux/logo.png",
+      "sha256": "411dbb7fc0",
+      "width": 900,
+      "height": 318,
+      "original_bytes": 40402,
+      "variants": [
+        {
+          "src": "assets/images/logo-411dbb7fc0-400.webp",
+          "width": 400,
+          "height": 141,
+          "bytes": 6468
+        },
+        {
+          "src": "assets/images/logo-411dbb7fc0-800.webp",
+          "width": 800,
+          "height": 283,
+          "bytes": 15416
+        },
+        {
+          "src": "assets/images/logo-411dbb7fc0-900.webp",
+          "width": 900,
+          "height": 318,
+          "bytes": 13820
+        }
+      ]
+    },
+    "assets/maintenance.jpg": {
+      "source": "contenu/medias-originaux/maintenance.jpg",
+      "sha256": "fc58c4c711",
+      "width": 1024,
+      "height": 768,
+      "original_bytes": 129662,
+      "variants": [
+        {
+          "src": "assets/images/maintenance-fc58c4c711-400.webp",
+          "width": 400,
+          "height": 300,
+          "bytes": 14870
+        },
+        {
+          "src": "assets/images/maintenance-fc58c4c711-800.webp",
+          "width": 800,
+          "height": 600,
+          "bytes": 36398
+        },
+        {
+          "src": "assets/images/maintenance-fc58c4c711-1024.webp",
+          "width": 1024,
+          "height": 768,
+          "bytes": 57446
+        }
+      ]
+    },
+    "assets/menuiserie.jpg": {
+      "source": "contenu/medias-originaux/menuiserie.jpg",
+      "sha256": "c97e20379c",
+      "width": 1024,
+      "height": 768,
+      "original_bytes": 126598,
+      "variants": [
+        {
+          "src": "assets/images/menuiserie-c97e20379c-400.webp",
+          "width": 400,
+          "height": 300,
+          "bytes": 18226
+        },
+        {
+          "src": "assets/images/menuiserie-c97e20379c-800.webp",
+          "width": 800,
+          "height": 600,
+          "bytes": 46728
+        },
+        {
+          "src": "assets/images/menuiserie-c97e20379c-1024.webp",
+          "width": 1024,
+          "height": 768,
+          "bytes": 75840
+        }
+      ]
+    },
+    "assets/paysagiste.jpg": {
+      "source": "contenu/medias-originaux/paysagiste.jpg",
+      "sha256": "06a17a5499",
+      "width": 1024,
+      "height": 768,
+      "original_bytes": 120315,
+      "variants": [
+        {
+          "src": "assets/images/paysagiste-06a17a5499-400.webp",
+          "width": 400,
+          "height": 300,
+          "bytes": 17542
+        },
+        {
+          "src": "assets/images/paysagiste-06a17a5499-800.webp",
+          "width": 800,
+          "height": 600,
+          "bytes": 47462
+        },
+        {
+          "src": "assets/images/paysagiste-06a17a5499-1024.webp",
+          "width": 1024,
+          "height": 768,
+          "bytes": 77632
+        }
+      ]
+    },
+    "assets/repriz-devenir-cles.webp": {
+      "source": "contenu/medias-originaux/repriz-devenir-cles.webp",
+      "sha256": "93301f4035",
+      "width": 1200,
+      "height": 1200,
+      "original_bytes": 131086,
+      "variants": [
+        {
+          "src": "assets/images/repriz-devenir-cles-93301f4035-400.webp",
+          "width": 400,
+          "height": 400,
+          "bytes": 22882
+        },
+        {
+          "src": "assets/images/repriz-devenir-cles-93301f4035-800.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 66086
+        },
+        {
+          "src": "assets/images/repriz-devenir-cles-93301f4035-1200.webp",
+          "width": 1200,
+          "height": 1200,
+          "bytes": 128258
+        }
+      ]
+    },
+    "assets/repriz-devenir-experimente.webp": {
+      "source": "contenu/medias-originaux/repriz-devenir-experimente.webp",
+      "sha256": "42b421ffe9",
+      "width": 1200,
+      "height": 1500,
+      "original_bytes": 119704,
+      "variants": [
+        {
+          "src": "assets/images/repriz-devenir-experimente-42b421ffe9-400.webp",
+          "width": 400,
+          "height": 500,
+          "bytes": 28448
+        },
+        {
+          "src": "assets/images/repriz-devenir-experimente-42b421ffe9-800.webp",
+          "width": 800,
+          "height": 1000,
+          "bytes": 66048
+        },
+        {
+          "src": "assets/images/repriz-devenir-experimente-42b421ffe9-1200.webp",
+          "width": 1200,
+          "height": 1500,
+          "bytes": 115082
+        }
+      ]
+    },
+    "assets/repriz-metier-batiment-renovation-800.webp": {
+      "source": "contenu/medias-originaux/repriz-metier-batiment-renovation-800.webp",
+      "sha256": "97ff6b737b",
+      "width": 800,
+      "height": 800,
+      "original_bytes": 121488,
+      "variants": [
+        {
+          "src": "assets/images/repriz-metier-batiment-renovation-800-97ff6b737b-400.webp",
+          "width": 400,
+          "height": 400,
+          "bytes": 39174
+        },
+        {
+          "src": "assets/images/repriz-metier-batiment-renovation-800-97ff6b737b-800.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 114138
+        }
+      ]
+    },
+    "assets/repriz-metier-boulangerie-800.webp": {
+      "source": "contenu/medias-originaux/repriz-metier-boulangerie-800.webp",
+      "sha256": "94ae2677e2",
+      "width": 800,
+      "height": 800,
+      "original_bytes": 107924,
+      "variants": [
+        {
+          "src": "assets/images/repriz-metier-boulangerie-800-94ae2677e2-400.webp",
+          "width": 400,
+          "height": 400,
+          "bytes": 34846
+        },
+        {
+          "src": "assets/images/repriz-metier-boulangerie-800-94ae2677e2-800.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 99810
+        }
+      ]
+    },
+    "assets/repriz-metier-industrie-800.webp": {
+      "source": "contenu/medias-originaux/repriz-metier-industrie-800.webp",
+      "sha256": "45681b9520",
+      "width": 800,
+      "height": 800,
+      "original_bytes": 82930,
+      "variants": [
+        {
+          "src": "assets/images/repriz-metier-industrie-800-45681b9520-400.webp",
+          "width": 400,
+          "height": 400,
+          "bytes": 27288
+        },
+        {
+          "src": "assets/images/repriz-metier-industrie-800-45681b9520-800.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 74592
+        }
+      ]
+    },
+    "assets/repriz-metier-viticulture-800.webp": {
+      "source": "contenu/medias-originaux/repriz-metier-viticulture-800.webp",
+      "sha256": "271a28acd1",
+      "width": 800,
+      "height": 800,
+      "original_bytes": 133412,
+      "variants": [
+        {
+          "src": "assets/images/repriz-metier-viticulture-800-271a28acd1-400.webp",
+          "width": 400,
+          "height": 400,
+          "bytes": 41274
+        },
+        {
+          "src": "assets/images/repriz-metier-viticulture-800-271a28acd1-800.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 127130
+        }
+      ]
+    },
+    "assets/stephane-studio.webp": {
+      "source": "contenu/medias-originaux/stephane-studio.webp",
+      "sha256": "6c13e7d22b",
+      "width": 900,
+      "height": 900,
+      "original_bytes": 54484,
+      "variants": [
+        {
+          "src": "assets/images/stephane-studio-6c13e7d22b-400.webp",
+          "width": 400,
+          "height": 400,
+          "bytes": 6816
+        },
+        {
+          "src": "assets/images/stephane-studio-6c13e7d22b-800.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 19382
+        },
+        {
+          "src": "assets/images/stephane-studio-6c13e7d22b-900.webp",
+          "width": 900,
+          "height": 900,
+          "bytes": 36418
+        }
+      ]
+    },
+    "assets/stephane.jpg": {
+      "source": "contenu/medias-originaux/stephane.jpg",
+      "sha256": "bad1f79652",
+      "width": 500,
+      "height": 500,
+      "original_bytes": 30731,
+      "variants": [
+        {
+          "src": "assets/images/stephane-bad1f79652-400.webp",
+          "width": 400,
+          "height": 400,
+          "bytes": 8752
+        },
+        {
+          "src": "assets/images/stephane-bad1f79652-500.webp",
+          "width": 500,
+          "height": 500,
+          "bytes": 13134
+        }
+      ]
+    },
+    "assets/travaux.jpg": {
+      "source": "contenu/medias-originaux/travaux.jpg",
+      "sha256": "2a72bd5be4",
+      "width": 1024,
+      "height": 768,
+      "original_bytes": 149390,
+      "variants": [
+        {
+          "src": "assets/images/travaux-2a72bd5be4-400.webp",
+          "width": 400,
+          "height": 300,
+          "bytes": 23010
+        },
+        {
+          "src": "assets/images/travaux-2a72bd5be4-800.webp",
+          "width": 800,
+          "height": 600,
+          "bytes": 67156
+        },
+        {
+          "src": "assets/images/travaux-2a72bd5be4-1024.webp",
+          "width": 1024,
+          "height": 768,
+          "bytes": 112324
+        }
+      ]
+    },
+    "assets/vigneron.jpg": {
+      "source": "contenu/medias-originaux/vigneron.jpg",
+      "sha256": "b45e68e3a8",
+      "width": 1024,
+      "height": 768,
+      "original_bytes": 151497,
+      "variants": [
+        {
+          "src": "assets/images/vigneron-b45e68e3a8-400.webp",
+          "width": 400,
+          "height": 300,
+          "bytes": 27028
+        },
+        {
+          "src": "assets/images/vigneron-b45e68e3a8-800.webp",
+          "width": 800,
+          "height": 600,
+          "bytes": 69304
+        },
+        {
+          "src": "assets/images/vigneron-b45e68e3a8-1024.webp",
+          "width": 1024,
+          "height": 768,
+          "bytes": 108968
+        }
+      ]
+    }
+  },
+  "original_bytes": 8869555,
+  "largest_variants_bytes": 2180610,
+  "all_variants_bytes": 3745140
+}

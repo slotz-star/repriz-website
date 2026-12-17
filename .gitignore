@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+.vercel/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.impeccable/
+.publication/
+maquettes/*.png
+maquettes/accueil-repriz-v*.html
